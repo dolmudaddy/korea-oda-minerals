@@ -1,7 +1,27 @@
 {
-  "total_weeks": 34,
-  "latest_week": "2026-11-22",
+  "total_weeks": 35,
+  "latest_week": "2026-11-29",
   "weeks": [
+    {
+      "week_of": "2026-11-29",
+      "filename": "cards_2026-11-29.json",
+      "total_cards": 42,
+      "category_counts": {
+        "oda_cooperation": 4,
+        "policy_regulation": 24,
+        "supply_chain_trade": 5,
+        "exploration_development": 8,
+        "research_academic": 1
+      },
+      "top_tags": [
+        "ESDM",
+        "니켈",
+        "인도네시아",
+        "카자흐스탄",
+        "하류산업화"
+      ],
+      "generated_at": "2026-11-29T03:39:49.359789+00:00"
+    },
     {
       "week_of": "2026-11-22",
       "filename": "cards_2026-11-22.json",
