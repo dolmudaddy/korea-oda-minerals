@@ -1,7 +1,27 @@
 {
-  "total_weeks": 35,
-  "latest_week": "2026-11-29",
+  "total_weeks": 36,
+  "latest_week": "2026-12-06",
   "weeks": [
+    {
+      "week_of": "2026-12-06",
+      "filename": "cards_2026-12-06.json",
+      "total_cards": 56,
+      "category_counts": {
+        "policy_regulation": 30,
+        "supply_chain_trade": 5,
+        "exploration_development": 11,
+        "oda_cooperation": 8,
+        "research_academic": 2
+      },
+      "top_tags": [
+        "ESDM",
+        "인도네시아",
+        "니켈",
+        "탄자니아",
+        "희토류"
+      ],
+      "generated_at": "2026-12-06T03:53:24.366925+00:00"
+    },
     {
       "week_of": "2026-11-29",
       "filename": "cards_2026-11-29.json",
