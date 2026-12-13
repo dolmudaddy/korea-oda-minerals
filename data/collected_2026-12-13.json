@@ -1,0 +1,2203 @@
+{
+  "schema_version": "card.v1",
+  "service": "kcmo",
+  "run_date": "2026-12-13",
+  "generated_at": "2026-12-13T09:58:50+00:00",
+  "mincore_version": "0.2.1",
+  "total": 47,
+  "cards": [
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "b59c63540d83",
+      "title": "Perhapi Susun Standar ESG Pertambangan Nasional untuk Menjembatani Kesenjangan Standar ESG Global",
+      "title_norm": "perhapi susun standar esg pertambangan nasional untuk menjembatani kesenjangan standar esg global",
+      "url": "https://nikel.co.id/2026/12/11/perhapi-susun-standar-esg-pertambangan-nasional-untuk-menjembatani-kesenjangan-standar-esg-global",
+      "gnews_url": null,
+      "source": {
+        "name": "Nikel.co.id (RSS)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:11+00:00",
+      "score": 21,
+      "body": {
+        "status": "full",
+        "chars": 6639,
+        "sha256": "e1614f0954266caafc45b5f430ba7f9ad53a42dc27bccca09d4d82e3e5ddb965",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "NIKEL.CO.ID, JAKARTA – Dewan Pakar Perhimpunan Ahli Pertambangan Indonesia (Perhapi), Dr.",
+          "Andi Erwin Syarif, S.T., mengatakan Perhapi tengah menyusun standar Environmental, Social, and Governance (ESG) pertambangan nasional yang disesuaikan dengan karakteristik industri pertambangan Indonesia."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/perhapi-susun-standar-esg-pertambangan-nasional-untuk-menjembatani-kesenjangan-standar-esg-global/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "39fc6200"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "c1e4b09be419",
+      "title": "ESDM Dorong Hilirisasi Mineral Tingkatkan Penguasaan Teknologi Pekerja Lokal",
+      "title_norm": "esdm dorong hilirisasi mineral tingkatkan penguasaan teknologi pekerja lokal",
+      "url": "https://nikel.co.id/2026/12/11/esdm-dorong-hilirisasi-mineral-tingkatkan-penguasaan-teknologi-pekerja-lokal",
+      "gnews_url": null,
+      "source": {
+        "name": "Nikel.co.id (RSS)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:12+00:00",
+      "score": 19,
+      "body": {
+        "status": "full",
+        "chars": 3441,
+        "sha256": "df8bd9d3ba9535c6775e5413f4b7d2dd1d418456173ad7577e6e8d07fb7967a8",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "Hazna Nurul Faiza: Gaji Pekerja Nikel Rp4,8 Juta, 91% Memiliki Kontrak Kerja",
+          "NIKEL.CO.ID, JAKARTA – Kementerian Energi dan Sumber Daya Mineral (ESDM) mendorong penguatan transfer teknologi dalam pengembangan investasi dan hilirisasi mineral di Indonesia."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/esdm-dorong-hilirisasi-mineral-tingkatkan-penguasaan-teknologi-pekerja-lokal/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "4f01ce1a"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "c2a3de13807c",
+      "title": "Mradi wa dhahabu Nyanzaga kuanza kazi Januari 2027",
+      "title_norm": "mradi wa dhahabu nyanzaga kuanza kazi januari 2027",
+      "url": "https://habarileo.co.tz/mradi-wa-dhahabu-nyanzaga-kuanza-kazi-januari-2027",
+      "gnews_url": null,
+      "source": {
+        "name": "HabariLeo - Madini (RSS)",
+        "domain": "habarileo.co.tz",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "sw"
+      },
+      "published": "2026-11-21",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:14+00:00",
+      "score": 17,
+      "body": {
+        "status": "full",
+        "chars": 2198,
+        "sha256": "89427044d9f1d8026da993afe3a501575340568650f9195299d2ec9e7fa7aea1",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-11-21",
+        "quotes": [
+          "Mwaka 2024, Perseus Mining ilinunua mradi huo na kufanya uamuzi wa mwisho wa uwekezaji Aprili 2025.",
+          "Nyanzaga unatarajiwa kuwa mgodi wa nne wa Perseus Mining barani Afrika na kuzalisha wastani wa zaidi ya wakia 200,000 za dhahabu kwa mwaka kuanzia mwaka wa fedha 2028 hadi 2035."
+        ],
+        "final_url": "https://habarileo.co.tz/mradi-wa-dhahabu-nyanzaga-kuanza-kazi-januari-2027/?utm_source=rss&utm_medium=rss&utm_campaign=mradi-wa-dhahabu-nyanzaga-kuanza-kazi-januari-2027",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Tanzania",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "b0343f57"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "451419cf5dfc",
+      "title": "Investasi Ekosistem Baterai CATIB di Karawang Capai US$5,7 Miliar",
+      "title_norm": "investasi ekosistem baterai catib di karawang capai us 5 7 miliar",
+      "url": "https://nikel.co.id/2026/12/11/investasi-ekosistem-baterai-catib-di-karawang-capai-us57-miliar",
+      "gnews_url": null,
+      "source": {
+        "name": "Nikel.co.id (RSS)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:15+00:00",
+      "score": 17,
+      "body": {
+        "status": "full",
+        "chars": 6974,
+        "sha256": "77ff87be570b9f4ce44fe55a1fe13448f2c313decba8e7e7fc1d3b2b2bd9798f",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "Proyek tersebut menelan investasi sebesar Rp18,29 triliun dan diproyeksikan menyerap 3.188 tenaga kerja, dengan 3.168 orang di antaranya merupakan tenaga kerja lokal.",
+          "(CBL) yang memiliki 70% saham dan Indonesia Battery Corporation (IBC) sebesar 30%."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/investasi-ekosistem-baterai-catib-di-karawang-capai-us57-miliar/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "25e4a57f"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "00b5f3a51ab7",
+      "title": "Presiden Prabowo dan Menko Bahlil Resmikan Pabrik Baterai CATIB dan Groundbreaking Smelter HPAL",
+      "title_norm": "presiden prabowo dan menko bahlil resmikan pabrik baterai catib dan groundbreaking smelter hpal",
+      "url": "https://tambang.co.id/presiden-prabowo-dan-menko-bahlil-resmikan-pabrik-baterai-catib-dan-groundbreaking-smelter-hpal",
+      "gnews_url": null,
+      "source": {
+        "name": "Tambang.co.id (RSS)",
+        "domain": "tambang.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-09",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:15+00:00",
+      "score": 16,
+      "body": {
+        "status": "full",
+        "chars": 6850,
+        "sha256": "4688c9795eb9f017623990bcf2706ff5e0091431fd346cb01983cfb787595a3f",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-09",
+        "quotes": [
+          "Proyek ini melibatkan Contemporary Amperex Technology Co., Limited (CATL), perusahaan asal Tiongkok yang disebut Bahlil menguasai sekitar 40% pasar baterai global.",
+          "Sementara itu, pembangunan fasilitas HPAL di Halmahera Timur memiliki nilai investasi sebesar USD2,5 miliar."
+        ],
+        "final_url": "https://tambang.co.id/presiden-prabowo-dan-menko-bahlil-resmikan-pabrik-baterai-catib-dan-groundbreaking-smelter-hpal/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "ddb60d0a"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "9dc8629c24df",
+      "title": "Indonesia Perkuat Kerja Sama Mineral Kritis dengan Korea Selatan - Limapagi",
+      "title_norm": "indonesia perkuat kerja sama mineral kritis dengan korea selatan",
+      "url": "https://limapagi.id/kerja-sama-mineral-indonesia-korea-selatan",
+      "gnews_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lOTZZcDZyNW5zVkJ1Wm1hMDNDbUxWMUhZNTk4dEhvRktJM2tiWlVTU3JWVW9sUk1VRmNXalk5SFJqTGxoVFlRS2c4QnJGLWlrMzNZTEVneWRTLXZSUXctRHFZZDNVc0Vzc2VFVUJuU2FBcjZY?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "limapagi.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-11-24",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:16+00:00",
+      "score": 16,
+      "body": {
+        "status": "full",
+        "chars": 5852,
+        "sha256": "bf1bdc39d574f06feb6c5e2612dfeb6ce8f93c3f9696e460c78879aaa51cc5e2",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-11-24",
+        "quotes": [
+          "Indonesia Perkuat Kerja Sama Mineral Kritis dengan Korea Selatan",
+          "Indonesia menjajaki pengembangan industri mineral kritis bersama Korea Selatan untuk memperkuat rantai pasok teknologi tinggi di Asia Tenggara."
+        ],
+        "final_url": "https://www.limapagi.id/kerja-sama-mineral-indonesia-korea-selatan",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia mineral strategis",
+          "priority_boost": 0,
+          "legacy_id": "8153a01a3928"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "e4ebe64a91a4",
+      "title": "Mining Cup 2026 Hadirkan Kompetisi Golf dan Aksi Kepedulian Sosial",
+      "title_norm": "mining cup 2026 hadirkan kompetisi golf dan aksi kepedulian sosial",
+      "url": "https://tambang.co.id/mining-cup-2026-hadirkan-kompetisi-golf-dan-aksi-kepedulian-sosial",
+      "gnews_url": null,
+      "source": {
+        "name": "Tambang.co.id (RSS)",
+        "domain": "tambang.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-08",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:16+00:00",
+      "score": 15,
+      "body": {
+        "status": "full",
+        "chars": 5136,
+        "sha256": "59edd7d56b3b327967cad48606a9d1ee7077396a98be1078615698a9daf1ada5",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-08",
+        "quotes": [
+          "“Mining Cup adalah ajang turnamen yang mempertemukan pelaku industri pertambangan, mulai dari kontraktor, pemilik konsesi, pemerintah, hingga profesi tambang lainnya,” jelas Arininta.",
+          "Pada penyelenggaraan tahun ini, PT Amman Mineral Nusa Tenggara (AMMAN) berhasil keluar sebagai juara."
+        ],
+        "final_url": "https://tambang.co.id/mining-cup-2026-hadirkan-kompetisi-golf-dan-aksi-kepedulian-sosial/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "e6bc3703"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "5c17a8c37323",
+      "title": "MDKA Gandeng Kontraktor JCHX Kembangkan Tambang Bawah Tanah Tujuh Bukit, Kontrak US$359,8 Juta",
+      "title_norm": "mdka gandeng kontraktor jchx kembangkan tambang bawah tanah tujuh bukit kontrak us 359 8 juta",
+      "url": "https://tambang.co.id/mdka-gandeng-kontraktor-jchx-kembangkan-tambang-bawah-tanah-tujuh-bukit-kontrak-us-359-8-juta",
+      "gnews_url": null,
+      "source": {
+        "name": "Tambang.co.id (RSS)",
+        "domain": "tambang.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-09",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:17+00:00",
+      "score": 14,
+      "body": {
+        "status": "full",
+        "chars": 3317,
+        "sha256": "a1496f667c91be8aa779c66bcdc853e9c6815e294b817f33b3596c03c2f2f342",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-09",
+        "quotes": [
+          "Perjanjian senilai sekitar US$359,8 juta tersebut memiliki jangka waktu pekerjaan lima tahun dan menjadi tahapan penting dalam pengembangan proyek.",
+          "Melalui perjanjian ini, JCHX akan mengerjakan pembangunan infrastruktur bawah tanah untuk membuka akses dari portal tambang menuju badan bijih (orebody)."
+        ],
+        "final_url": "https://tambang.co.id/mdka-gandeng-kontraktor-jchx-kembangkan-tambang-bawah-tanah-tujuh-bukit-kontrak-us-359-8-juta/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "09d6f846"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "56497ffc3132",
+      "title": "Industri Baterai Nasional Bidik 30% Pasar PLTS 100 GW",
+      "title_norm": "industri baterai nasional bidik 30 pasar plts 100 gw",
+      "url": "https://nikel.co.id/2026/12/11/industri-baterai-nasional-bidik-30-pasar-plts-100-gw",
+      "gnews_url": null,
+      "source": {
+        "name": "Nikel.co.id (RSS)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:18+00:00",
+      "score": 14,
+      "body": {
+        "status": "full",
+        "chars": 5745,
+        "sha256": "dd2dd586f7ea33fe871205a2d13e5b5ee4be853bc5367fffccfa50c2934488a7",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "NIKEL.CO.ID, JAKARTA – Industri baterai nasional berpeluang memasok sekitar 20–30% kebutuhan baterai untuk mendukung program pembangunan pembangkit listrik tenaga surya (PLTS) berkapasitas 100 gigawatt (GW).",
+          "PLTS 100 GWp Diproyeksikan Membutuhkan Baterai hingga 300 GWh"
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/industri-baterai-nasional-bidik-30-pasar-plts-100-gw/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "8cff753f"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "127a14fd98f2",
+      "title": "Indonesian company cleared to breed rare golden cats for pet trade after lone objection dropped",
+      "title_norm": "indonesian company cleared to breed rare golden cats for pet trade after lone objection dropped",
+      "url": "https://news.mongabay.com/2026/12/indonesian-company-cleared-to-breed-rare-golden-cats-for-pet-trade-after-lone-objection-dropped",
+      "gnews_url": null,
+      "source": {
+        "name": "Mongabay - Conservation News",
+        "domain": "news.mongabay.com",
+        "tier": null,
+        "tier_weight": 5,
+        "language": "en"
+      },
+      "published": "2026-12-10",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:18+00:00",
+      "score": 14,
+      "body": {
+        "status": "full",
+        "chars": 13186,
+        "sha256": "0fcd08f67638f78cec8b697d2d83b8d2c0164e234ba649f1d056d4ef953d76b1",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-10",
+        "quotes": [
+          "“Asian golden cats are notoriously difficult to breed in captivity … It remains unclear how the facility could avoid inbreeding without taking more animals from the wild, putting wild populations at risk.”",
+          "“The process itself raises serious questions,” said Freyer from Pro Wildlife."
+        ],
+        "final_url": "https://news.mongabay.com/2026/12/indonesian-company-cleared-to-breed-rare-golden-cats-for-pet-trade-after-lone-objection-dropped/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "35f32f42"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "c1e4b09be419",
+      "title": "ESDM Dorong Hilirisasi Mineral Tingkatkan Penguasaan Teknologi Pekerja Lokal - Media Nikel Indonesia",
+      "title_norm": "esdm dorong hilirisasi mineral tingkatkan penguasaan teknologi pekerja lokal",
+      "url": "https://nikel.co.id/2026/12/11/esdm-dorong-hilirisasi-mineral-tingkatkan-penguasaan-teknologi-pekerja-lokal",
+      "gnews_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkg1RWtWZ05OX0pXWHc4cDZ0VE9kUXh6eEhQaVNqUnNLaktBSmhSSU5rcWZUOGtMLTU4eGdsWXBaS0E2VHlOaTNPUWpWbHpaNG9RZHJ6ZGhwMFZzZDZFdUM2TFo2QS1MQTdmVFVwM0ZwVWplbUJOMk1oNF9VbDc5YXUycGQ5UzNDa1hzMUNpSF9lMWNpTlNoSzFHVkZzWDgwQ01FZUFMQ2FXTzlN?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:19+00:00",
+      "score": 14,
+      "body": {
+        "status": "full",
+        "chars": 3441,
+        "sha256": "df8bd9d3ba9535c6775e5413f4b7d2dd1d418456173ad7577e6e8d07fb7967a8",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "Hazna Nurul Faiza: Gaji Pekerja Nikel Rp4,8 Juta, 91% Memiliki Kontrak Kerja",
+          "NIKEL.CO.ID, JAKARTA – Kementerian Energi dan Sumber Daya Mineral (ESDM) mendorong penguatan transfer teknologi dalam pengembangan investasi dan hilirisasi mineral di Indonesia."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/esdm-dorong-hilirisasi-mineral-tingkatkan-penguasaan-teknologi-pekerja-lokal/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "b397856d5f81"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "298094aff31f",
+      "title": "Prabowo Andalkan Danantara Percepat Investasi Hilirisasi - Media Nikel Indonesia",
+      "title_norm": "prabowo andalkan danantara percepat investasi hilirisasi",
+      "url": "https://nikel.co.id/2026/12/09/prabowo-andalkan-danantara-percepat-investasi-hilirisasi",
+      "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFBHeU9OSWJqRFk2am9QcEJFaGt3VzVTcUNnak9aeUlxX3prUVBtUkpOZ3VhSWdJaDMtMUl2dUlCTDVXQUs4MGY2LWhLVFhwc0VXUHRUeVAwTDZPZGt0bU9KWndHN05ObUNTZDVlN1dSZUFkMVdocHR2MmdvdWRhUjk2S09mQlZEMEdwdk4wMV8yZw?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-09",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:20+00:00",
+      "score": 14,
+      "body": {
+        "status": "full",
+        "chars": 5002,
+        "sha256": "67cafdd2e570ea7622053e492838a6facf7c98361a51e619d4daaee0b24dbb05",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-09",
+        "quotes": [
+          "Kebutuhan tersebut semakin besar seiring dengan rencana pemerintah mengembangkan hilirisasi terhadap 28 komoditas strategis yang membutuhkan investasi sekitar US$614 miliar dan berpotensi meningkat hingga US$700 miliar.",
+          "- Prabowo Kantongi Komitmen Investasi US$285 Miliar dalam Tiga Pekan"
+        ],
+        "final_url": "https://nikel.co.id/2026/12/09/prabowo-andalkan-danantara-percepat-investasi-hilirisasi/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "45eb8b0e7994"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "ea3224410f90",
+      "title": "Cadangan Bauksit Tumbuh 76%, ANTAM Perkuat Rantai Pasok Industri Aluminium Nasional",
+      "title_norm": "cadangan bauksit tumbuh 76 antam perkuat rantai pasok industri aluminium nasional",
+      "url": "https://tambang.co.id/cadangan-bauksit-tumbuh-76-antam-perkuat-rantai-pasok-industri-aluminium-nasional",
+      "gnews_url": null,
+      "source": {
+        "name": "Tambang.co.id (RSS)",
+        "domain": "tambang.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-07",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:20+00:00",
+      "score": 13,
+      "body": {
+        "status": "full",
+        "chars": 3526,
+        "sha256": "ca264fdca97d7881a481e9672e74b9f78420b0ee3ee1edffb84d08f19ae9e49a",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-07",
+        "quotes": [
+          "Hingga 31 Desember 2025, cadangan bauksit konsolidasian ANTAM tercatat mencapai 213,9 juta wet metric ton (wmt), meningkat sekitar 76% dibandingkan posisi akhir 2023 sebesar 121,69 juta wmt."
+        ],
+        "final_url": "https://tambang.co.id/cadangan-bauksit-tumbuh-76-antam-perkuat-rantai-pasok-industri-aluminium-nasional/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "537a49c8"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "55efb3af51d2",
+      "title": "S. Korean, Mongolian FMs discuss cooperation on critical minerals, trade - Yonhap News Agency",
+      "title_norm": "s korean mongolian fms discuss cooperation on critical minerals trade",
+      "url": "https://en.yna.co.kr/view/AEN20261123009700315",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1adU5ya0tEMkl2cjRnNnZKZlR1WExFM21xa3pscDFFc2MtOHEyWWVzb3Fna1F0RDE1VENwdDlBVnF3SEJiMXQ0bUs0QlBEUDU1ajFDUFlCTTNfUQ?oc=5",
+      "source": {
+        "name": "Google News (MN:en)",
+        "domain": "en.yna.co.kr",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "en"
+      },
+      "published": "2026-11-23",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:22+00:00",
+      "score": 13,
+      "body": {
+        "status": "full",
+        "chars": 1717,
+        "sha256": "ef32fa3add01bb92586f6f29458c91a29ed2354b2dfe53bad4832a06957f767c",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-11-23",
+        "quotes": [
+          "23 (Yonhap) -- The top diplomats of South Korea and Mongolia discussed bilateral cooperation on critical minerals, trade, technology and other key issues during their talks in Seoul on Monday, the foreign ministry said."
+        ],
+        "final_url": "https://en.yna.co.kr/view/AEN20261123009700315",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Mongolia",
+          "source_type": "google_news",
+          "search_query": "Mongolia critical minerals Korea",
+          "priority_boost": 0,
+          "legacy_id": "57dd1488e2b4"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "ecde0dc4c23c",
+      "title": "PPA Raih Gold ICS Award 2026",
+      "title_norm": "ppa raih gold ics award 2026",
+      "url": "https://tambang.co.id/ppa-raih-gold-ics-award-2026",
+      "gnews_url": null,
+      "source": {
+        "name": "Tambang.co.id (RSS)",
+        "domain": "tambang.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-09",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:22+00:00",
+      "score": 11,
+      "body": {
+        "status": "full",
+        "chars": 3875,
+        "sha256": "1f85669d61240a3375f98d27ab9d17e1e2ef4ce378f00a3abb6ad42fb1b83ffe",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-09",
+        "quotes": [
+          "Tingkat frekuensi kecelakaan pada semester I 2026 juga turun 32,2% dibandingkan 2025.",
+          "Pencapaian ini didukung lingkup operasional yang melibatkan hampir 25.000 pekerja dengan total 83,1 juta jam kerja sepanjang 2025."
+        ],
+        "final_url": "https://tambang.co.id/ppa-raih-gold-ics-award-2026/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "01dca4d1"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "f1bc7ba0d147",
+      "title": "Perhapi: Penerapan ESG Pertambangan Harus Disesuaikan dengan Kemampuan Perusahaan",
+      "title_norm": "perhapi penerapan esg pertambangan harus disesuaikan dengan kemampuan perusahaan",
+      "url": "https://nikel.co.id/2026/12/11/perhapi-penerapan-esg-pertambangan-harus-disesuaikan-dengan-kemampuan-perusahaan",
+      "gnews_url": null,
+      "source": {
+        "name": "Nikel.co.id (RSS)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:23+00:00",
+      "score": 11,
+      "body": {
+        "status": "full",
+        "chars": 4408,
+        "sha256": "e575c648793466889374e7376e4b7a791f3ea0eb2d34247081164a94abc654f2",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "“Kalau kita nanti dengan standar ESG yang kita buat ini, bahwa perusahaan positif, bagus, itu menjadi semacam akses buat perusahaan untuk mendapat permodalan di perbankan atau lembaga keuangan,” katanya.",
+          "Dewan Pakar Perhimpunan Ahli Pertambangan Indonesia (Perhapi), Dr."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/perhapi-penerapan-esg-pertambangan-harus-disesuaikan-dengan-kemampuan-perusahaan/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "81770510"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "ae9420520718",
+      "title": "Standar ESG Tambang Nasional Diharapkan Bisa Permudah Akses Pembiayaan",
+      "title_norm": "standar esg tambang nasional diharapkan bisa permudah akses pembiayaan",
+      "url": "https://nikel.co.id/2026/12/11/standar-esg-tambang-nasional-diharapkan-bisa-permudah-akses-pembiayaan",
+      "gnews_url": null,
+      "source": {
+        "name": "Nikel.co.id (RSS)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:24+00:00",
+      "score": 11,
+      "body": {
+        "status": "full",
+        "chars": 5605,
+        "sha256": "08b37f1750d292c58389db979b64d20eb5f08b1328ee175409af11d6f5cb03fd",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "“Investor yang akan memberikan pendanaan harus paham bahwa dana yang akan diberikan ke perusahaan tersebut, perusahaan itu sudah patuh terhadap aspek lingkungan, aspek sosial, dan aspek governance,” jelasnya.",
+          "Dewan Pakar Perhimpunan Ahli Pertambangan Indonesia (Perhapi), Dr."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/standar-esg-tambang-nasional-diharapkan-bisa-permudah-akses-pembiayaan/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "13a9c06f"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "296374eaf581",
+      "title": "Andi Erwin Syarif: Risiko Rantai Pasok Perlu Diantisipasi Sejak Perencanaan Tambang",
+      "title_norm": "andi erwin syarif risiko rantai pasok perlu diantisipasi sejak perencanaan tambang",
+      "url": "https://nikel.co.id/2026/12/11/andi-erwin-syarif-risiko-rantai-pasok-perlu-diantisipasi-sejak-perencanaan-tambang",
+      "gnews_url": null,
+      "source": {
+        "name": "Nikel.co.id (RSS)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:24+00:00",
+      "score": 11,
+      "body": {
+        "status": "full",
+        "chars": 7508,
+        "sha256": "aab1621c59f324f67b1f0c016d59f4e4a9caf29d0156d0999f6b026b780a355a",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "“Jika mata rantai supply chain misalnya putus, maka mitigasi operasionalnya seperti itu tidak menyelesaikan masalah mendasar,” ujar Andi.",
+          "“ESG adalah salah satu instrumen yang saya harapkan membuat pertambangan kita, pertambangan nasional kita bermartabat, punya nilai, punya value,” ungkapnya."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/andi-erwin-syarif-risiko-rantai-pasok-perlu-diantisipasi-sejak-perencanaan-tambang/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "6d33e427"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "0b5d7fdb8bcb",
+      "title": "ABM Investama Hadirkan Sarana Belajar bagi Siswa di Muara Gembong Lewat Kelas Inspirasi",
+      "title_norm": "abm investama hadirkan sarana belajar bagi siswa di muara gembong lewat kelas inspirasi",
+      "url": "https://tambang.co.id/abm-investama-hadirkan-sarana-belajar-bagi-siswa-di-muara-gembong-lewat-kelas-inspirasi",
+      "gnews_url": null,
+      "source": {
+        "name": "Tambang.co.id (RSS)",
+        "domain": "tambang.co.id",
+        "tier": null,
+        "tier_weight": 3,
+        "language": "id"
+      },
+      "published": "2026-12-08",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:25+00:00",
+      "score": 10,
+      "body": {
+        "status": "full",
+        "chars": 5091,
+        "sha256": "ef3312c72d75a664c095f3850e22e08261bfb974056ef3de81caf3f66bfa1ecd",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-08",
+        "quotes": [],
+        "final_url": "https://tambang.co.id/abm-investama-hadirkan-sarana-belajar-bagi-siswa-di-muara-gembong-lewat-kelas-inspirasi/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "90c047c2"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "5cfde03e2a13",
+      "title": "Op-Ed: Indonesia tames nickel output but fails to lift prices",
+      "title_norm": "op ed indonesia tames nickel output but fails to lift prices",
+      "url": "https://mining.com/web/op-ed-indonesia-tames-nickel-output-but-fails-to-lift-prices",
+      "gnews_url": null,
+      "source": {
+        "name": "Mining.com - Critical Minerals (category)",
+        "domain": "mining.com",
+        "tier": null,
+        "tier_weight": 5,
+        "language": "en"
+      },
+      "published": "2026-12-09",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:25+00:00",
+      "score": 10,
+      "body": {
+        "status": "full",
+        "chars": 4126,
+        "sha256": "1e25803789bb8500eed149422574f3cc86b96ab9282c5ee7224dd55fb5fd3c82",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-09",
+        "quotes": [
+          "London Metal Exchange (LME) three-month nickel CMNI3 has surrendered its early-year gains and is back trading close to the $15,000-per-metric-ton level, which is where it was at the start of January.",
+          "Global inventory of refined nickel remains stubbornly high at close to 500,000 tons."
+        ],
+        "final_url": "https://www.mining.com/web/op-ed-indonesia-tames-nickel-output-but-fails-to-lift-prices/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "68c82cda"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "957eb44837e6",
+      "title": "Tak Perlu Bangun Smelter Baru, Cukup Tingkatkan Hilirisasi Nikel untuk Hasilkan Produk Bernilai Tambah Lebih Tinggi - Media Nikel Indonesia",
+      "title_norm": "tak perlu bangun smelter baru cukup tingkatkan hilirisasi nikel untuk hasilkan produk bernilai tambah lebih tinggi",
+      "url": "https://nikel.co.id/2026/11/18/tak-perlu-bangun-smelter-baru-cukup-tingkatkan-hilirisasi-nikel-untuk-hasilkan-produk-bernilai-tambah-lebih-tinggi",
+      "gnews_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0FJUUhSVjYwVVVWY21HZlpqRDZCZlRTNVp2REQyc0F4WHVUd3hldUtrcVYzdjVaeEFCY28xb2NXSHZOSlYxVVVQeXlqVjluLWJYWU9pd2REdGdSWkdUUVN0Ung5dDl0RVdYR0FCNnpMN2hkZndLT1lSLVRGUXd6MkE0el93aHNDMWhWR29zOXNMNmtJZXJPZmZoaHBmRUtoWU1MZmxDZ09HcWVOWnJzb2JLNDZqNzBKby16TjJMeFlTVjN2aDFqWkVua1Ixa2V6eDY1WXloS21scXZwR2dN?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-11-18",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:26+00:00",
+      "score": 10,
+      "body": {
+        "status": "full",
+        "chars": 4862,
+        "sha256": "8760bddf0974e8b0f7a4f96ad9f65e82efc5f0d0c9f93005beb2026237a33042",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-11-18",
+        "quotes": [
+          "Tanpa kebijakan kewajiban pengolahan dan pemurnian mineral di dalam negeri, nilai ekspor nikel Indonesia diperkirakan hanya mencapai sekitar US$5 miliar.",
+          "Tetapi, melalui kebijakan hilirisasi, nilai ekspor tersebut dapat meningkat hingga US$35 miliar."
+        ],
+        "final_url": "https://nikel.co.id/2026/11/18/tak-perlu-bangun-smelter-baru-cukup-tingkatkan-hilirisasi-nikel-untuk-hasilkan-produk-bernilai-tambah-lebih-tinggi/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "66942d480534"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "5419660a06e6",
+      "title": "RUU Komoditas Strategis Buka Peluang Optimalisasi Nilai Tambah Mineral Indonesia - RM.ID",
+      "title_norm": "ruu komoditas strategis buka peluang optimalisasi nilai tambah mineral indonesia",
+      "url": "https://rm.id/baca-berita/ekonomi-bisnis/338369/ruu-komoditas-strategis-buka-peluang-optimalisasi-nilai-tambah-mineral-indonesia",
+      "gnews_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0NoWFkwQ2kybUh1VFNTQ3lUam5YSWxudXlfWHNWWlJzZDdXUWhKOG5Jb01GUnBsaWRIU1hKSzNzRF80YlRZd0d0SVZKekRmNEdDckhoeEdUb3FGeWJHYVRiNGg4YXFZR1hXU05wTWp2TGNnNWJYVFN2enQ1d0haSEJhNkhFRFVESXZHSXI0bi1yUEdjaDRHVm9DcHprNlNkOHNyT3A0OWxSenlKQTMtMm5IMDdKT0xuZ2RoVDlGenEtNVF4TW1J?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "rm.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:27+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 4489,
+        "sha256": "38f8029f3ef967b9fac41154cf1fe33482bc5bd7f8b1954039eb1e466d5f197a",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "RUU Komoditas Strategis Buka Peluang Optimalisasi Nilai Tambah Mineral Indonesia",
+          "RM.id Rakyat Merdeka - Holding Industri Pertambangan Indonesia MIND ID memandang pembahasan Rancangan Undang-Undang (RUU) Komoditas Strategis sebagai momentum untuk memperkuat koordinasi perdagangan mineral nasional."
+        ],
+        "final_url": "https://rm.id/baca-berita/ekonomi-bisnis/338369/ruu-komoditas-strategis-buka-peluang-optimalisasi-nilai-tambah-mineral-indonesia",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia mineral strategis",
+          "priority_boost": 0,
+          "legacy_id": "f3a5e5d5ccae"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "299d13fbd61c",
+      "title": "RUU Komoditas Strategis Buka Peluang Optimalisasi Nilai Tambah Mineral Indonesia - investor.id",
+      "title_norm": "ruu komoditas strategis buka peluang optimalisasi nilai tambah mineral indonesia",
+      "url": "https://investor.id/business/465448/ruu-komoditas-strategis-buka-peluang-optimalisasi-nilai-tambah-mineral-indonesia",
+      "gnews_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVhGcVdOYWRuakdqS0Y0akxlMGR3ZF9rbGViUjJhNGFYcWtUR2l3Vk5JbHhZQW1Bd0JVc0dkWlV4RUtSRUxjWFBEdDI0dG9pOUk0MUxkR1ctdzNPY2NvemtHdDA1aE9aT1NLc0tRcFlxRVhYUVdIYUsyMnFHUjBFZy00VGY4NlFDekhGM3VGUWVOYWxjcmNQdzUwMTl3TVAzd1ZwSlUwcnFQMGNDNm50d0I2c1VXZUk?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "investor.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:27+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 5761,
+        "sha256": "9f76683818b8ff3608168197b265fa4c515763e37754c777ae74d50c7d30d32a",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "Baca juga: BUMN Dapat Tambang Baru, Saham Diramal Kasih Return 35%",
+          "RUU Komoditas Strategis Buka Peluang Optimalisasi Nilai Tambah Mineral Indonesia"
+        ],
+        "final_url": "https://investor.id/business/465448/ruu-komoditas-strategis-buka-peluang-optimalisasi-nilai-tambah-mineral-indonesia",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia mineral strategis",
+          "priority_boost": 0,
+          "legacy_id": "4e62590e617f"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "985b75b33f1a",
+      "title": "Tiga Proyek Vale Indonesia Bergerak Maju, Hilirisasi Nikel Terus... - SINDOmakassar",
+      "title_norm": "tiga proyek vale indonesia bergerak maju hilirisasi nikel terus",
+      "url": "https://sindomakassar.com/read/ekbis/30107/tiga-proyek-vale-indonesia-bergerak-maju-hilirisasi-nikel-terus-digenjot-1796800351",
+      "gnews_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnhPWUxaeE03V2o5UDRQMTN4UUtQb1JlZTFucW8zWnFFNG4ydUlTTHZQdU1WU0VwS3A1dFNVck95WGpxOWdkYzVOMzFkX29qdzdXeUpMbGVLSmRtdDRYVUxNa1hzZ2tSYzFyaDVxX1FWdmlQX2ZQOFdUVTlJX1QtT0ozNUs4N0xGdG94dFFQYkJCcFFnWmZUb0QwZlRQeTJ0cmY0bWdVQXcwQ3FxU2hfOTdqOFdsYWVJdTIzUmNUd1QtakdM0gHLAUFVX3lxTE0wVExzUXNmcFpIajQtMUhrT3BiTTM5ZzBMVDFYOUpUNDkzZkJQVEJJdkJybUh4anNEQXBGaXU0MjIwNG8yQTRETVVKUEo1UjI5eUY0U3JTVVRfQ1B5dHlVajBSR1Z0eVlPTDdETXdnWmQ4SHg5MzhuWG9LWGVHaFU2a2lsWVNlaEUtNXp3eUJoWHZDWTRYQkFjMkFzeXY3dkFvVzBSd0lYOVNaMVlBUUxRS3dYUnZMSEpSYzRraExhbXhFM3h1N0pyVXBn?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "sindomakassar.com",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-12",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:29+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 5969,
+        "sha256": "6db85cfc0df7d116f39777defe543cd80243e8b00ea431dc0ccfc199052c4c2f",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-12",
+        "quotes": [
+          "Di Pomalaa, pembangunan fasilitas pertambangan telah mencapai 89 persen.",
+          "Sementara itu, pembangunan fasilitas pengolahan nikel berteknologi High-Pressure Acid Leach (HPAL) mencapai 96,4 persen dan telah memasuki tahap komisioning."
+        ],
+        "final_url": "https://sindomakassar.com/read/ekbis/30107/tiga-proyek-vale-indonesia-bergerak-maju-hilirisasi-nikel-terus-digenjot-1796800351",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "a509e048c1f2"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "31f4816a92c5",
+      "title": "Hilirisasi Mineral Jadi Penopang Industri Nasional - Media Nikel Indonesia",
+      "title_norm": "hilirisasi mineral jadi penopang industri nasional",
+      "url": "https://nikel.co.id/2026/12/11/hilirisasi-mineral-jadi-penopang-industri-nasional",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLTJ4VkdtTklTTnlyR0VzeXdmTVAzZFF6MFJQWi1sWG5LOEtxZ3hjS3Q4ZV82bjJyM2FrZVIyOXZ6ZE1fUlMxN0VteEVxd2N3QUVLTThvZUJld1JpUmhlSzZFdV9PYWRGQ090djY5NEstdHQzN05nTGsxRHVUeGVhUWhsNk54Ykk5LVE?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:29+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 3186,
+        "sha256": "1abcc69eec1a1488d8f69bf738a87519868c6298d5b2988c92e4fba70556d081",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "Prabowo: Hilirisasi 28 Komoditas Butuh Investasi US$700 Miliar",
+          "“Hilirisasi merupakan instrumen untuk memastikan nilai tambah dalam pengelolaan sumber daya alam lebih banyak dinikmati di dalam negeri,” jelasnya."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/hilirisasi-mineral-jadi-penopang-industri-nasional/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "255fa2922ee3"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "af08b0d8b751",
+      "title": "Hilirisasi Nikel, Ambisi RI Jadi Juragan Baterai - CNBC Indonesia",
+      "title_norm": "hilirisasi nikel ambisi ri jadi juragan baterai",
+      "url": "https://cnbcindonesia.com/news/20261211120242-4-793258/hilirisasi-nikel-ambisi-ri-jadi-juragan-baterai",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQmdLdUpSdjVIMEJ0Y0dYRUdWNlgwemd4OGxlZHZFNnVuNDFCVTY4TU8zTG9XRUhWaVQwbUhNclBRMS1OS2swRVVzRlZwM1JXQkV5RW44d0ZXVmgwaUpCbzR2WllULTYwNjQ2TXhGNW01UFluMnhVdmJ1ekxoQ01wOEd6TDJxOXBSblZyX0lfVkptNVNwX2NRRWo0N0pUUTBhTUFnaW9xeHFfZ9IBrwFBVV95cUxNRjNXWWUzNHFJekxGOWNaZ1N0enhjT0tLNTV0dmtJcHRPMUdGV3R3NFFtRUNGRFQtQVJtbGNnYWIxUXFGWXJMSWxoZTV0UTFkckl0bFBUbUFHWWZkTkxBSzhZVlBZRVRFNkFXV3pJclVTc2ZuVnFuRVBYM1hacGdKdVR6RUV1YUNBZ1MxcjNiRGcydVNBdk9fZVhMcGhYbUdvdWNrWWVOZE1jZDBpNWdR?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "cnbcindonesia.com",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:30+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 4842,
+        "sha256": "473afe126088388861e3496baeedd875e8edfdb23675443b8cdc5459a34c4870",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "Pemerintah menargetkan total nilai ekspor produk hilirisasi nikel tersebut dapat menembus setidaknya US$ 45 miliar setara Rp 817 triliun hingga akhir tahun 2026.",
+          "\"Nilai ekspor produk nikel hilir meningkat dari sekitar US$ 3,3 miliar pada tahun 2017 menjadi sekitar US$ 40 miliar pada tahun 2025."
+        ],
+        "final_url": "https://www.cnbcindonesia.com/news/20261211120242-4-793258/hilirisasi-nikel-ambisi-ri-jadi-juragan-baterai",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "b323edd104eb"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "36748db175de",
+      "title": "Vale Indonesia Kebut Proyek Hilirisasi: Pomalaa & Morowali Cetak Penjualan Bijih Nikel 4,27 Juta Ton - lajur.co",
+      "title_norm": "vale indonesia kebut proyek hilirisasi pomalaa morowali cetak penjualan bijih nikel 4 27 juta ton",
+      "url": "https://lajur.co/vale-indonesia-kebut-proyek-hilirisasi-pomalaa-morowali-cetak-penjualan-bijih-nikel-427-juta-ton",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjBjek0ybTZJdjdoLURsQm5zOUFKTHgxcDNRdGFDMTllNU50dXhNTU5hRi1sX2pYNHBuSU9ySU44NHd6R3lLRHFreFVrQkdKNnBkQ0E1TnNzYm9zTndMcGdjQ3Z4bVJSd0Q3LUpydk9ETU40WHkzT0FMMnJLN3BzdE1yUzBsclRlZlBmbmo3Rk5vbGpCVHUzWF8wbEFCVE53UEhwZDY4aDJrLWNjcExGendKNm5tTVpaYWc?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "lajur.co",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-10",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:33+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 8172,
+        "sha256": "b43dc06e39189206a701c175ba6dfaec8d60fbe16941c9343ef471f37279e6e9",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-10",
+        "quotes": [
+          "Hingga Kuartal III 2026, ketiga proyek tersebut menunjukkan kemajuan pembangunan, sementara aktivitas pertambangan di Pomalaa dan Morowali telah membukukan penjualan bijih nikel mencapai 4,27 juta wet metric ton (wmt).",
+          "Di Pomalaa, pengembangan fasilitas pertambangan IGP telah mencapai 89 persen."
+        ],
+        "final_url": "https://www.lajur.co/vale-indonesia-kebut-proyek-hilirisasi-pomalaa-morowali-cetak-penjualan-bijih-nikel-427-juta-ton/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "4da8cfaf8cf3"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "bb86f7c424e4",
+      "title": "Dampak Positif Jangka Panjang Hilirisasi Nikel PT GNI dan Manfaatnya bagi Indonesia Halaman 1 - Kompasiana.com",
+      "title_norm": "dampak positif jangka panjang hilirisasi nikel pt gni dan manfaatnya bagi indonesia halaman 1",
+      "url": "https://m.kompasiana.com/greg.nafanu/6662837634777c40416ded12/dampak-positif-jangka-panjang-hilirisasi-nikel-pt-gni-dan-manfaatnya-bagi-indonesia",
+      "gnews_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSnFHc2w3TGZfZk1IMUpqcnVNQ3huZlNVRnBGWF9LUDdiMTR4NVdZdGxnZDZuLUxrMEhrdHJMSXRmT3lUWjBTS19VNkk5ZU5VR01DUDFPaGZCY1ZDOVJVZjlLYU9Zay1RS0JrX1B6M1BicU83VC1HZ2FkemNqTDlSWE5jTWxNV0ZTZnd3S2NRdHFOcDlRZkpVRGJSbHdWdkc2SVNudUNiZ1FtYVBrNFNENDdIUEk5VWVFUjY1djNoSk8zaWw1R21PTEQ3WkVoMWJ6ZEpzbEFIdVhHcDYxU3c?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "m.kompasiana.com",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-12",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:33+00:00",
+      "score": 9,
+      "body": {
+        "status": "title_only",
+        "chars": 0,
+        "sha256": null,
+        "source": "none",
+        "block_type": "parse_fail",
+        "http_status": 202,
+        "extracted_date": null,
+        "quotes": [],
+        "final_url": "https://m.kompasiana.com/greg.nafanu/6662837634777c40416ded12/dampak-positif-jangka-panjang-hilirisasi-nikel-pt-gni-dan-manfaatnya-bagi-indonesia",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "c355331d6445"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "567fa3f01d2f",
+      "title": "Ketua Komisi XII DPR Sebut Pabrik Baterai Perkuat Hilirisasi Nikel - CNBC Indonesia",
+      "title_norm": "ketua komisi xii dpr sebut pabrik baterai perkuat hilirisasi nikel",
+      "url": "https://cnbcindonesia.com/news/20261209193259-4-792665/ketua-komisi-xii-dpr-sebut-pabrik-baterai-perkuat-hilirisasi-nikel",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjJIMlFuVWFWVjMwNk5fTWR2bDRaU0dHNE1wZkQwQkJNOFlCS250ZmtnZDcyOUVob1Ytb0k4OHl6bjVQc0UzWGxQRVlIS1htTEIwWmNRamxmQkdUQVBPTUZ6Slg5Z1ZKXy1tQVUwRHNFNU5KbXM1UGJvb0ZjWnp2eUsyMlRzOEFBOHNtblppcHNidWZIcU5nLTFDaVJVdzhLLWJKSFlEUEhaeUlyMHZqUHZaMkUzbnFBVmd2cnpzUFNENHPSAcgBQVVfeXFMT3FlX0liYnQ3WURBQmVfSWU2cFNxZzZHUC01QVVZY1R3ZnJlV0hnUkQxamlVbzExaVo0NUF0dmZ2WjczV0djNFVXRXVXRW9wMTRVV3V0RV9idDlacEszYl9Vck1UZEtZWkhRX3ZubVRCeUFoVEpkZDNBcnk3dnRCblNNeW1DTllMYklrMG1wZ1FST1VWZURZVndjMjJINzFyR1RJbmFCRWJrZnU0c1pHR2Rld1pYS1lHYllxUW5BOVRDSXJ6REpmWEs?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "cnbcindonesia.com",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-09",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:34+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 5831,
+        "sha256": "3d3566a0a4c9db41cded0ac520c04ac66bab2f63ad4e28d847adea4e2553d2cb",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-09",
+        "quotes": [
+          "Total investasi pengembangan ekosistem baterai EV ini mencapai US$5,7 miliar atau sekitar Rp105 triliun.",
+          "Sementara itu, pabrik baterai CATIB dibangun dengan nilai investasi sekitar Rp12,33 triliun."
+        ],
+        "final_url": "https://www.cnbcindonesia.com/news/20261209193259-4-792665/ketua-komisi-xii-dpr-sebut-pabrik-baterai-perkuat-hilirisasi-nikel",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "d12f6ea015bc"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "608c6154cd9f",
+      "title": "Hilirisasi Mineral Didorong Serap Tenaga Kerja - Media Nikel Indonesia",
+      "title_norm": "hilirisasi mineral didorong serap tenaga kerja",
+      "url": "https://nikel.co.id/2026/12/11/hilirisasi-mineral-didorong-serap-tenaga-kerja",
+      "gnews_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzJEcHpvaUhCSWFkaWJObERveTlGQjBFcF9pTElCOWI0cVVVTUJsem1MZHB1dXVQT3gtaEpsMGdNYnhqMHRmN3N4RWc2SjlJVmNtZ0RwMFBCdWNnUXhxMmdheExlU0EtZjJsbmVESGJGekZCaE1NX3JlRzExa3dLamhJVUU?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:34+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 3149,
+        "sha256": "1a9dd279f89eed0f9f245698a72a753dbff26b754c6109d8fcc3a0643bf5ae1c",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "“Tetapi juga bagaimana investasi yang terkumpul itu menciptakan lapangan kerja yang memberikan nilai tambah,” katanya.",
+          "Investasi di sektor energi dan mineral tidak hanya ditargetkan meningkatkan kapasitas produksi, tetapi juga menciptakan kesempatan kerja serta memperkuat aktivitas ekonomi nasional."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/hilirisasi-mineral-didorong-serap-tenaga-kerja/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "ed7fd50a9446"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "a870ff131963",
+      "title": "Prabowo: Hilirisasi 28 Komoditas Butuh Investasi US$700 Miliar - Media Nikel Indonesia",
+      "title_norm": "prabowo hilirisasi 28 komoditas butuh investasi us 700 miliar",
+      "url": "https://nikel.co.id/2026/12/09/prabowo-hilirisasi-28-komoditas-butuh-investasi-us700-miliar",
+      "gnews_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQktfQ0FVbWY3Z3NuWWJXZWlQOUc2WW8zV1VTV2pNTW5EaDhPQTdiRy12cFptOHlYdEU2WlNGWHRub0ROUV92TVJ0RUpIZTNiWUhRVnJkdWl6ZGsxWUR6ZXBGVzFXdmEzWTZKMHdYUUxsSFNoMm1UNHYzcll6a1VUQWw0a2pBX2Y1cmMwbjgwdG5PdHlpQlZr?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-09",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:35+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 3825,
+        "sha256": "e2fe79fb7c030e1d66418890e39e4185337fc76f52695e7188729428a3915ad7",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-09",
+        "quotes": [
+          "NIKEL.CO.ID, JAKARTA – Presiden Prabowo Subianto mengungkapkan, program hilirisasi 28 komoditas strategis Indonesia membutuhkan investasi sekitar US$614 miliar.",
+          "Pemerintah Telah Susun Peta Jalan Hilirisasi 28 Komoditas, Butuh Investasi Rp618 Triliun"
+        ],
+        "final_url": "https://nikel.co.id/2026/12/09/prabowo-hilirisasi-28-komoditas-butuh-investasi-us700-miliar/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "a9bee3c8ce9e"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "29dfdd0ab53b",
+      "title": "Bahlil Dorong Kontraktor dan UMKM Lokal Masuk Rantai Pasok Hilirisasi - Media Nikel Indonesia",
+      "title_norm": "bahlil dorong kontraktor dan umkm lokal masuk rantai pasok hilirisasi",
+      "url": "https://nikel.co.id/2026/12/11/bahlil-dorong-kontraktor-dan-umkm-lokal-masuk-rantai-pasok-hilirisasi",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazBkb09EenlNeVh4ako4TTVFd3dKa0xCd0JiQVFJNGxSNTdlVkdRMVJWMTFsTzh5RF9uRDJUUHdpckhWMlpiS3FIWmJheFVUN0owZU9IdmJlZUtTaWJDQ3Z4TnE1T3hjVmRTcUxCUS15RmVIOVN1Z21qMFF6Q0NxVThGa25uOHk2Tl9uYS1ZeXVCam8xazRwVmNHM083WXdySl8w?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-11",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:36+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 5578,
+        "sha256": "9546f14511752a0a4afdff68cc7fb732063cfb895e310ec617567b2f856e59e6",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-11",
+        "quotes": [
+          "Dalam pengembangan ekosistem baterai, pemerintah memperkirakan investasi di Maluku Utara mencapai sekitar US$2,5 miliar dengan potensi penyerapan hingga 35.000 tenaga kerja, baik secara langsung maupun tidak langsung.",
+          "- Investasi Ekosistem Baterai CATIB di Karawang Capai US$5,7 Miliar"
+        ],
+        "final_url": "https://nikel.co.id/2026/12/11/bahlil-dorong-kontraktor-dan-umkm-lokal-masuk-rantai-pasok-hilirisasi/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "b749e9bdec9a"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "ca9436a3f42a",
+      "title": "Komisi XII DPR RI Dorong Percepatan Hilirisasi Logam Tanah Jarang - Media Nikel Indonesia",
+      "title_norm": "komisi xii dpr ri dorong percepatan hilirisasi logam tanah jarang",
+      "url": "https://nikel.co.id/2026/12/10/komisi-xii-dpr-ri-dorong-percepatan-hilirisasi-logam-tanah-jarang",
+      "gnews_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3V4eTA0V2lHNVhCZVUtR0JRZmhpUmdyNDdZUEVpVk1pdjdobVdTa0JHa3pKT290UlIzX0ZiYWFEUEtGQTVmeVNpZ3R4MTRiTUlzUDhNdVpXOWQtVkRHNnJNM05Zd3lUVVVfYzJRM0J5QUZLSzJhQWdwOVF2djVJREpSRllFbVEtWV9fNVZPUmg3bkNHbGJkZ0gyek5KZw?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-10",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:37+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 2978,
+        "sha256": "ea840bebb227f14b44bd3af217140835be2d90fa02b7505b0ce771c701d97bfc",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-10",
+        "quotes": [
+          "Prabowo Ungkap Potensi Mineral Kritis RI, Logam Tanah Jarang Capai US$200 Miliar",
+          "- Prabowo Kantongi Komitmen Investasi US$285 Miliar dalam Tiga Pekan"
+        ],
+        "final_url": "https://nikel.co.id/2026/12/10/komisi-xii-dpr-ri-dorong-percepatan-hilirisasi-logam-tanah-jarang/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "8202391122f7"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "8c6310a8b242",
+      "title": "Việt Nam và Pháp thúc đẩy hợp tác chiến lược về năng lượng, khoáng sản và công nghệ vũ trụ - Báo Tin tức và Dân tộc - TTXVN",
+      "title_norm": "việt nam và pháp thúc đẩy hợp tác chiến lược về năng lượng khoáng sản và công nghệ vũ trụ báo tin tức và dân tộc",
+      "url": "https://baotintuc.vn/viet-nam-va-phap-thuc-day-hop-tac-chien-luoc-ve-nang-luong-khoang-san-va-cong-nghe-vu-tru-post1407484.html",
+      "gnews_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWhlTXl5NW1yRDJkS2FQY3pTUmRiYXZpcXJQWGt4WFJOVkJtenF3a3gtRmZiVWpHcWllRmY0eGNjSDFhZEZFY0RreGc1dlZsbDRUYW9SOVU0eUpfSUF3cUJORUZESGNaS3ZxakdqOGh6MlByb0FST3hmSml1ZktmWG93TU13RExfUDBPdXQ2bjhLdjlnMDZQejJJWlBPNVNpSzJKTUg2M3YybmZnZUZQcUItNEVOQXNyaUdLck4yQTF4a3VQenc?oc=5",
+      "source": {
+        "name": "Google News (VN:vi)",
+        "domain": "baotintuc.vn",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "vi"
+      },
+      "published": "2026-12-01",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:38+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 3992,
+        "sha256": "475034a2c09c1539027e4847a930f54ca6f6b48463261b47089656ec52dad372",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-01",
+        "quotes": [],
+        "final_url": "https://baotintuc.vn/viet-nam-va-phap-thuc-day-hop-tac-chien-luoc-ve-nang-luong-khoang-san-va-cong-nghe-vu-tru-post1407484.html",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Vietnam",
+          "source_type": "google_news",
+          "search_query": "Việt Nam khoáng sản chiến lược",
+          "priority_boost": 0,
+          "legacy_id": "7540dbe923f4"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "a792f78a73f2",
+      "title": "Как Казахстан создаст запас урана, равный семи годам добычи «Казатомпрома» - Kursiv Media",
+      "title_norm": "как казахстан создаст запас урана равный семи годам добычи казатомпрома",
+      "url": "https://kz.kursiv.media/2026-11-24/zhnb-uran-dlya-gosrezerva-kazahstana-budet-postavlyatsya-v-ramkah-novyh-kontraktov",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTEpHS1ZEdV8wSDVTNW9oMzU1OWlQcXloSk1lbkJDVUdzM180S0lwUjdHU1dNb0NrVHV4WEJfbEttcXhINHpOS2pMTnhhYXJrUERHWFRub25jSG81ZzUzU0RxTm9rV2lqVlJ5Q3RGQTRoenVJWG9tc0k0OURySW5aMUZ4M3ByLWlWRDlHRHlueEtyTERJUUdmQk5waGpOQUdZMlE1bkM2cmwxNUhIbHl5am53Z2pWR0RmZkE?oc=5",
+      "source": {
+        "name": "Google News (KZ:kk)",
+        "domain": "kz.kursiv.media",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "kk"
+      },
+      "published": "2026-11-24",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:39+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 2528,
+        "sha256": "b0dda02ba01b24cacc0f758871c115853f9ae5a43a4b7f4211e7ec3095300419",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-11-24",
+        "quotes": [
+          "По действующим контрактам на добычу недропользователи должны соблюдать годовой объем добычи урана в пределах +-20% от контрактных обязательств."
+        ],
+        "final_url": "https://kz.kursiv.media/2026-11-24/zhnb-uran-dlya-gosrezerva-kazahstana-budet-postavlyatsya-v-ramkah-novyh-kontraktov/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Kazakhstan",
+          "source_type": "google_news",
+          "search_query": "Қазақстан уран",
+          "priority_boost": 0,
+          "legacy_id": "c39c37dee7b0"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "3ed76efd9944",
+      "title": "В Казахстане создадут стратегический резерв урана для обеспечения собственных АЭС - Kazakhstan Today",
+      "title_norm": "в казахстане создадут стратегический резерв урана для обеспечения собственных аэс",
+      "url": "https://kt.kz/rus/state/v_kazahstane_sozdadut_strategicheskiy_rezerv_urana_dlya_1378004148.html",
+      "gnews_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS2dyMU9OdUV1RTE3VkR4eFkwRDVfb3NPMDRZS1dUMEtPc0c0bWJvTmc1azNlQ0FhcE56Z2dEQ2RXUzVMX1Bxd1JoYk9LM3FEQ2VvSU5vejZVcG1HNHN2SUkwUWJIQl9wY3NyQ08tS19TYmVQWE1KQ3Vwa1E1SzZ6dE96RmVtd1lUTGFnWGRkdXVqbGppekVoSmxNbHZueTBp?oc=5",
+      "source": {
+        "name": "Google News (KZ:kk)",
+        "domain": "kt.kz",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "kk"
+      },
+      "published": "2026-11-13",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:40+00:00",
+      "score": 9,
+      "body": {
+        "status": "full",
+        "chars": 1394,
+        "sha256": "9821d42c56773c961374548ffd98de9892e85c6103640a51865aa8af2014e151",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-11-13",
+        "quotes": [
+          "Об этом сообщил председатель Агентства РК по атомной энергии Алмасадам Саткалиев на мероприятии в рамках конференции \"Мировые атомные дни\" в Анталье."
+        ],
+        "final_url": "https://www.kt.kz/rus/state/v_kazahstane_sozdadut_strategicheskiy_rezerv_urana_dlya_1378004148.html",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Kazakhstan",
+          "source_type": "google_news",
+          "search_query": "Қазақстан уран",
+          "priority_boost": 0,
+          "legacy_id": "966087bde78e"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "1901eef6e532",
+      "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
+      "title_norm": "indonesia discovers rare earth reserves worth over 200 billion president says",
+      "url": "https://mining.com/web/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says",
+      "gnews_url": null,
+      "source": {
+        "name": "Mining.com - Critical Minerals (category)",
+        "domain": "mining.com",
+        "tier": null,
+        "tier_weight": 5,
+        "language": "en"
+      },
+      "published": "2026-12-03",
+      "published_from": "rss",
+      "collected_at": "2026-12-13T09:58:41+00:00",
+      "score": 8,
+      "body": {
+        "status": "full",
+        "chars": 1477,
+        "sha256": "6150c2b0d87f338aefb12afb7c6e03bc8cb2dd37bf36864f9ab4affb5b51f164",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-03",
+        "quotes": [
+          "Indonesia has recently discovered new rare earth deposits worth more than $200 billion, President Prabowo Subianto said on Thursday.",
+          "“We have many important and strategic minerals and we keep finding day-by-day new reserves of significant minerals,” Prabowo told an investment forum."
+        ],
+        "final_url": "https://www.mining.com/web/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "1c2485c3"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "e2bf18c8ffd8",
+      "title": "T. Battulga: “Mongolia Mining Will Continue to Set the Standard for International Mining Exhibitions”",
+      "title_norm": "t battulga mongolia mining will continue to set the standard for international mining exhibitions",
+      "url": "https://mongolianminingjournal.com/a/75543",
+      "gnews_url": null,
+      "source": {
+        "name": "Mongolian Mining Journal - English",
+        "domain": "mongolianminingjournal.com",
+        "tier": null,
+        "tier_weight": 5,
+        "language": "en"
+      },
+      "published": "2026-12-01",
+      "published_from": "meta",
+      "collected_at": "2026-12-13T09:58:42+00:00",
+      "score": 8,
+      "body": {
+        "status": "full",
+        "chars": 10098,
+        "sha256": "919877ceb7b57dd3f9fafab15389371948717c06434ef9999ea014819ce8e82f",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-01",
+        "quotes": [
+          "National manufacturers have also come to meet nearly 100% of the mining sector's demand for protective clothing and footwear.",
+          "The Mongolia Mining International Exhibition is set to open its doors for the 16th consecutive year."
+        ],
+        "final_url": "https://www.mongolianminingjournal.com/a/75543",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Mongolia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "0753a2b6"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "70a9172b7518",
+      "title": "LUDGER RATTMANN: MONGOLIA COULD DEVELOP THE MIDSTREAM PROCESSING CAPACITY GERMANY NEEDS FOR RARE EARTH ELEMENTS",
+      "title_norm": "ludger rattmann mongolia could develop the midstream processing capacity germany needs for rare earth elements",
+      "url": "https://mongolianminingjournal.com/a/75547",
+      "gnews_url": null,
+      "source": {
+        "name": "Mongolian Mining Journal - English",
+        "domain": "mongolianminingjournal.com",
+        "tier": null,
+        "tier_weight": 5,
+        "language": "en"
+      },
+      "published": "2026-12-02",
+      "published_from": "meta",
+      "collected_at": "2026-12-13T09:58:43+00:00",
+      "score": 8,
+      "body": {
+        "status": "full",
+        "chars": 6717,
+        "sha256": "8b4cd237e22b9fa2cc0e6187a417bd1971691da5cfe6b2ac8562e782746c1d1e",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-02",
+        "quotes": [
+          "German industry can work effectively with semi-finished products such as magnets, and we already import substantial quantities of them-approximately 13,000 tonnes annually, worth around €1 billion.",
+          "At that rate, transportation would account for less than 2% of the product's value."
+        ],
+        "final_url": "https://www.mongolianminingjournal.com/a/75547",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Mongolia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "49acdc10"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "b4f843d91363",
+      "title": "2026-11-17A MONGOLIAN CRITICAL MINERALS RESEARCH AND INNOVATION (R&I) HUB IS NEEDED",
+      "title_norm": "2026 11 17a mongolian critical minerals research and innovation r i hub is needed",
+      "url": "https://mongolianminingjournal.com/a/75502",
+      "gnews_url": null,
+      "source": {
+        "name": "Mongolian Mining Journal - English",
+        "domain": "mongolianminingjournal.com",
+        "tier": null,
+        "tier_weight": 5,
+        "language": "en"
+      },
+      "published": "2026-11-17",
+      "published_from": "meta",
+      "collected_at": "2026-12-13T09:58:44+00:00",
+      "score": 8,
+      "body": {
+        "status": "full",
+        "chars": 6324,
+        "sha256": "d717e2a024d69a1381bcf5dece5a6bbf24466b96b585ec0b83388d02d9a528a8",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-11-17",
+        "quotes": [
+          "The international roundtable conference and cooperation workshop titled \"Critical Minerals: Opportunities and Challenges\" was held on 14-15 October 2026.",
+          "A panel discussion also explored the development of strategic value chains based on critical mineral resources."
+        ],
+        "final_url": "https://www.mongolianminingjournal.com/a/75502",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Mongolia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "39b738a4"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "4a74577dc0e6",
+      "title": "2026-05-14OYU TOLGOI DONATES A SCANNING ELECTRON MICROSCOPE (SEM) TO GERMAN-MONGOLIAN INSTITUTE FOR RESOURCES AND TECHNOLOGY",
+      "title_norm": "2026 05 14oyu tolgoi donates a scanning electron microscope sem to german mongolian institute for resources and technology",
+      "url": "https://mongolianminingjournal.com/a/75056",
+      "gnews_url": null,
+      "source": {
+        "name": "Mongolian Mining Journal - English",
+        "domain": "mongolianminingjournal.com",
+        "tier": null,
+        "tier_weight": 5,
+        "language": "en"
+      },
+      "published": "2026-05-14",
+      "published_from": "meta",
+      "collected_at": "2026-12-13T09:58:44+00:00",
+      "score": 8,
+      "body": {
+        "status": "full",
+        "chars": 1790,
+        "sha256": "18a641dbabf5548d4b625b3651728131021a203f6f1472ec1930c5541e210580",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-05-14",
+        "quotes": [
+          "The advanced equipment, designed for high-precision mineral analysis, was provided through an investment of MNT 276 million.",
+          "This laboratory will be of great importance not only to Oyu Tolgoi, but also to other companies operating in Mongolia’s mining sector.”"
+        ],
+        "final_url": "https://www.mongolianminingjournal.com/a/75056",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Mongolia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "0f934580"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "ec1702997f10",
+      "title": "ORANO HOLDS OPENING CEREMONY FOR MONGOLIA’S ZUUVCH-OVOO URANIUM PROJECT",
+      "title_norm": "orano holds opening ceremony for mongolia s zuuvch ovoo uranium project",
+      "url": "https://mongolianminingjournal.com/a/75130",
+      "gnews_url": null,
+      "source": {
+        "name": "Mongolian Mining Journal - English",
+        "domain": "mongolianminingjournal.com",
+        "tier": null,
+        "tier_weight": 5,
+        "language": "en"
+      },
+      "published": "2026-06-16",
+      "published_from": "meta",
+      "collected_at": "2026-12-13T09:58:45+00:00",
+      "score": 8,
+      "body": {
+        "status": "full",
+        "chars": 1778,
+        "sha256": "938db27abf757dccb7d5fde5d98dc8eb6f6509d69d7ce057647749683b00404d",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-06-16",
+        "quotes": [
+          "Under the agreement, an initial investment of MNT 1 billion will be allocated to local development projects.",
+          "The company also plans to gradually increase this support, with annual contributions projected to reach approximately USD 1 million per year in the future."
+        ],
+        "final_url": "https://www.mongolianminingjournal.com/a/75130",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Mongolia",
+          "source_type": "tier_source",
+          "search_query": null,
+          "priority_boost": 0,
+          "legacy_id": "3215cc8b"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "c7b965b505d4",
+      "title": "Cadangan Nikel Indonesia Dinilai Masih Cukup untuk Dukung Hilirisasi - Media Nikel Indonesia",
+      "title_norm": "cadangan nikel indonesia dinilai masih cukup untuk dukung hilirisasi",
+      "url": "https://nikel.co.id/2026/12/07/cadangan-nikel-indonesia-dinilai-masih-cukup-untuk-dukung-hilirisasi",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU3lBVElvcXg2VzZHRU9RV0ZZVTNNaC1DaERNdllYZVZ3T3FEbUcwRlpNQVdTeXRPREtnbDFlcUN5NFFHdE9EZndpalZ1Sk1QcndyT0dHZ0JaSTBuZ1FzcGg3amNUN292S1RDNXRYcjhTZzhRVnBfODZRN3JpblB4Y21RbkJkVmtJVmRNa3ZTWk13WEV6SXhocnVUem1ZNjNzMEE?oc=5",
+      "source": {
+        "name": "Google News (ID:id)",
+        "domain": "nikel.co.id",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "id"
+      },
+      "published": "2026-12-07",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:46+00:00",
+      "score": 8,
+      "body": {
+        "status": "full",
+        "chars": 3666,
+        "sha256": "d9f772bc350bb729716eb4a5117884cba3fa43a63644fb04a47ef1cb7ad95193",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-07",
+        "quotes": [
+          "Namun, dari jumlah tersebut, baru 257 IUP atau sekitar 62% yang telah menyampaikan laporan sumber daya dan cadangan.",
+          "Artinya, masih terdapat sekitar 38% IUP yang belum melaporkan data tersebut."
+        ],
+        "final_url": "https://nikel.co.id/2026/12/07/cadangan-nikel-indonesia-dinilai-masih-cukup-untuk-dukung-hilirisasi/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "Indonesia hilirisasi nikel",
+          "priority_boost": 0,
+          "legacy_id": "d6a9bb3abdaa"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "bd7388e8b1a5",
+      "title": "Казахстан ищет новый уран: «Казатомпром» расширяет геологоразведку - pkzsk.info",
+      "title_norm": "казахстан ищет новый уран казатомпром расширяет геологоразведку",
+      "url": "https://pkzsk.info/kazahstan-ishhet-novyj-uran_-kazatomprom-rasshiryaet-geologorazvedku",
+      "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMFNqYW1MTUtXUVdqVVdvWjNVQld3d1hjcktudU44V2FXMWtKYi1kUkluZzJEWGhsd3dxMmkyYno1Q3NfUktYLVBLNEtLcktUQ19OSWl3czdGbm5RMjdzX1RSd041RFhUb0U1VnI2NWpfempxX1FlMHVYRTlfYlBkTGtxOWpId3FIZC1RbjlJVEd1QQ?oc=5",
+      "source": {
+        "name": "Google News (KZ:ru)",
+        "domain": "pkzsk.info",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "ru"
+      },
+      "published": "2026-12-09",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:46+00:00",
+      "score": 8,
+      "body": {
+        "status": "full",
+        "chars": 2333,
+        "sha256": "8543b495d076ed1236f43666c7847a2a9c84c14abc6a83cdc4e5c13f52d81d6b",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-09",
+        "quotes": [],
+        "final_url": "https://pkzsk.info/kazahstan-ishhet-novyj-uran_-kazatomprom-rasshiryaet-geologorazvedku/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Kazakhstan",
+          "source_type": "google_news",
+          "search_query": "Казахстан уран Казатомпром",
+          "priority_boost": 0,
+          "legacy_id": "7f7f22ba9f28"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "e58a931444e9",
+      "title": "광해광업공단, 인도네시아서 '핵심광물 재자원화 ODA 착수보고회·현지연수' 개최 - 데일리안",
+      "title_norm": "광해광업공단 인도네시아서 핵심광물 재자원화 oda 착수보고회 현지연수 개최",
+      "url": "https://dailian.co.kr/news/view/1725591/%EA%B4%91%ED%95%B4%EA%B4%91%EC%97%85%EA%B3%B5%EB%8B%A8-%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%EC%84%9C-%ED%95%B5%EC%8B%AC%EA%B4%91%EB%AC%BC-%EC%9E%AC-2026",
+      "gnews_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb0luaXVkRjNLN05qQUs2dGY3Zk1uT05mMmM3OU9jczdOR3J4bVJOUnVLQkl6WTNaS3JTNmVRT3N1Y3M5ZUw1aHg1WHQxb1VhOHRjNEwzTUpaMUgwNGR5TDNaUmhhc3BoNkF3Ym84MlFxYTNQeXJvNWRrRkViUEtfTDl2Q3k5SEF0MHVWQ3dZcEV0eEVlYktsOThQNHl4ZW5fT01FOXlDMnBLdElReFYySEZFaEwyaUVBT1JoX1VRTHl5RmtMejU5Nnd6ckNGVkpHNTBza0k2MWVMaXA4WkxFOExhZnNVc1FfN3ZNOGlkX01MdnJ4ckxqcExUMzJxNEROMUdZQ0c4R3ltLWhzeTJTdmRhX19Qc0kxS2JGakhIZFcxOHRYWm4tM1h5TG9TUQ?oc=5",
+      "source": {
+        "name": "Google News (KR:ko)",
+        "domain": "dailian.co.kr",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "ko"
+      },
+      "published": "2026-12-10",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:48+00:00",
+      "score": 8,
+      "body": {
+        "status": "partial",
+        "chars": 745,
+        "sha256": "9b282155891e28d50e362efc21c88957969d25588c28cb677f228f00b4466144",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-10",
+        "quotes": [
+          "'인도네시아 광업폐기물 내 핵심광물 재자원화 시스템 구축사업'은 올해부터 2030년까지 총사업비 129억원 규모로 추진된다.",
+          "정영국 KOMIR 해외지원처장은 \"광업폐기물은 환경관리의 대상인 동시에 핵심광물의 새로운 공급원이 될 수 있는 중요한 자원\"이라며 \"이번 사업을 통해 인도네시아의 지속가능한 광업 발전을 지원하고 우리 기업의 재자원화 기술 해외진출과 핵심광물 공급망 다변화로 이어지는 양국 간 자원협력 기반을 마련할 수 있도록 노력하겠다\"고 밝혔다."
+        ],
+        "final_url": "https://www.dailian.co.kr/news/view/1725591/%EA%B4%91%ED%95%B4%EA%B4%91%EC%97%85%EA%B3%B5%EB%8B%A8-%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%EC%84%9C-%ED%95%B5%EC%8B%AC%EA%B4%91%EB%AC%BC-%EC%9E%AC-2026",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Indonesia",
+          "source_type": "google_news",
+          "search_query": "한국 인도네시아 핵심광물",
+          "priority_boost": 0,
+          "legacy_id": "1c6594ab1b5e"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "b60c7118e37d",
+      "title": "한국세라믹기술원, 베트남과 희토류 기술협력 논의 - 경남미디어",
+      "title_norm": "한국세라믹기술원 베트남과 희토류 기술협력 논의",
+      "url": "https://mediagn.co.kr/news/articleView.html?idxno=31377",
+      "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mdFNyY3pNbEZsTXUtMEYyZlByUzRSajJwYjJ5ZFlYWmpya3RNeWU1enVDMC1jb1h4eTN4V3JsWEQyTTR4eXdtY25qQ0Z2cHQ0M1gtU2Z6VUVNcVBFa3cwbkxLaHh6Vng5R05F?oc=5",
+      "source": {
+        "name": "Google News (KR:ko)",
+        "domain": "mediagn.co.kr",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "ko"
+      },
+      "published": "2026-11-24",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:50+00:00",
+      "score": 8,
+      "body": {
+        "status": "partial",
+        "chars": 592,
+        "sha256": "af24e00136b947590141ce87816e1b548c2fdc36a9b1db05aeba7054b12690c4",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-11-24",
+        "quotes": [
+          "한국세라믹기술원이 지난 11일부터 13일까지 진주 본원에서 베트남 정부·연구기관·대학 관계자들과 첨단세라믹 소재 공급망 다변화와 희토류 기술협력 방안을 논의했다.",
+          "베트남 방사성희유원소연구소는 희토류 성분 분리와 고순도 원료 확보에 관한 연구성과를 발표했다."
+        ],
+        "final_url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31377",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Vietnam",
+          "source_type": "google_news",
+          "search_query": "한국 베트남 희토류",
+          "priority_boost": 0,
+          "legacy_id": "a2653b52b001"
+        }
+      }
+    },
+    {
+      "schema_version": "card.v1",
+      "service": "kcmo",
+      "card_id": "1736133a8656",
+      "title": "Mining In Myanmar And Laos Likely Caused Heightened Mekong Arsenic Levels - Eurasia Review",
+      "title_norm": "mining in myanmar and laos likely caused heightened mekong arsenic levels",
+      "url": "https://eurasiareview.com/10122026-mining-in-myanmar-and-laos-likely-caused-heightened-mekong-arsenic-levels",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObDRxYXQxMUQtdGt5c3FubHMyV01WTTJGZndhUTJRUV9zZEFOZUNsV0pWWFBqbk1GV1pJRlg4VEhSazB0bmtnTnVuTVpNNXBtZHNweTZPSDVhNWQxQ2ZLd1I1TnFQeFp6d3k0VXJMZ3hUcE1rYlpRblJobDBHNnEzcWlGMTdfY2J3R0dxRVpvcm1vVHZBeFhyQVlTbzVQZFQtT3UwUGtCWlZTV2dERjFzcTVNWQ?oc=5",
+      "source": {
+        "name": "Google News (LA:en)",
+        "domain": "eurasiareview.com",
+        "tier": null,
+        "tier_weight": 1,
+        "language": "en"
+      },
+      "published": "2026-12-10",
+      "published_from": "gnews",
+      "collected_at": "2026-12-13T09:58:50+00:00",
+      "score": 3,
+      "body": {
+        "status": "full",
+        "chars": 5186,
+        "sha256": "630e07c7927df1da761a78d6955a729f1acc7af3778c2bb4bb926591c47b86b6",
+        "source": "trafilatura",
+        "block_type": null,
+        "http_status": 200,
+        "extracted_date": "2026-12-10",
+        "quotes": [
+          "As of December 2026, there are 2,905 unregulated mines in the region, about 43% of which are leach mines – the type which use chemicals to extract gold and other valuable minerals from crushed rock or rock formations.",
+          "“What is frightening is that these mines haven’t stopped,” said Roykaew."
+        ],
+        "final_url": "https://www.eurasiareview.com/10122026-mining-in-myanmar-and-laos-likely-caused-heightened-mekong-arsenic-levels/",
+        "strategies_tried": []
+      },
+      "summary_input_max_chars": 4000,
+      "summary": null,
+      "provenance": null,
+      "ext": {
+        "kcmo": {
+          "country": "Laos",
+          "source_type": "google_news",
+          "search_query": "Laos gold mine",
+          "priority_boost": 0,
+          "legacy_id": "a0bdb574dcfa"
+        }
+      }
+    }
+  ]
+}

@@ -166,5 +166,26 @@
     "pub_date": "2026-11-07T00:00:00+00:00",
     "body_length": 6135,
     "processed_at": "2026-12-06T03:48:23.642600+00:00"
+  },
+  "367fd34c91b0": {
+    "url": "https://www.madini.go.tz/news/construction-of-the-iron-processing-plant-gains-momentum-in-nala-dodoma",
+    "title": "Construction of the iron processing plant gains momentum in Nala, Dodoma.",
+    "pub_date": "2026-12-11T00:00:00+00:00",
+    "body_length": 2345,
+    "processed_at": "2026-12-13T09:58:58.094900+00:00"
+  },
+  "8a447f7e443e": {
+    "url": "https://www.madini.go.tz/news/tanzania-demonstrates-readiness-for-regional-mineral-value-addition",
+    "title": "Tanzania Demonstrates Readiness for Regional Mineral Value Addition",
+    "pub_date": "2026-12-09T00:00:00+00:00",
+    "body_length": 2798,
+    "processed_at": "2026-12-13T09:58:59.385537+00:00"
+  },
+  "ad88e550e7eb": {
+    "url": "https://www.madini.go.tz/news/president-samia-to-officially-launch-nyanzaga-gold-mine-in-early-2027",
+    "title": "President Samia to Officially Launch Nyanzaga Gold Mine in Early 2027",
+    "pub_date": "2026-12-07T00:00:00+00:00",
+    "body_length": 3783,
+    "processed_at": "2026-12-13T09:59:00.645594+00:00"
   }
 }
