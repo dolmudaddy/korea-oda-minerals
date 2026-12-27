@@ -1,7 +1,26 @@
 {
-  "total_weeks": 38,
-  "latest_week": "2026-12-20",
+  "total_weeks": 39,
+  "latest_week": "2026-12-27",
   "weeks": [
+    {
+      "week_of": "2026-12-27",
+      "filename": "cards_2026-12-27.json",
+      "total_cards": 18,
+      "category_counts": {
+        "supply_chain_trade": 3,
+        "policy_regulation": 12,
+        "research_academic": 2,
+        "exploration_development": 1
+      },
+      "top_tags": [
+        "인도네시아",
+        "ESDM",
+        "니켈",
+        "석탄",
+        "카자흐스탄"
+      ],
+      "generated_at": "2026-12-27T02:23:46.807236+00:00"
+    },
     {
       "week_of": "2026-12-20",
       "filename": "cards_2026-12-20.json",

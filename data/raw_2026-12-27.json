@@ -1,0 +1,613 @@
+{
+  "generated_at": "2026-12-27T02:22:03.823098+00:00",
+  "stats": {
+    "sources_tried": 32,
+    "items_fetched": 461,
+    "items_qualified": 34,
+    "google_news_queries": 129,
+    "google_news_items": 6258,
+    "per_source": {
+      "Lao News Agency (KPL) - English": {
+        "fetched": 20,
+        "qualified": 0
+      },
+      "Daily News Tanzania (RSS)": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "HabariLeo - Madini (RSS)": {
+        "fetched": 10,
+        "qualified": 0
+      },
+      "Tambang.co.id (RSS)": {
+        "fetched": 15,
+        "qualified": 4
+      },
+      "Nikel.co.id (RSS)": {
+        "fetched": 10,
+        "qualified": 2
+      },
+      "Dunia Energi (RSS)": {
+        "fetched": 10,
+        "qualified": 0
+      },
+      "Ruang Energi (RSS)": {
+        "fetched": 10,
+        "qualified": 0
+      },
+      "VietnamPlus - English (Vietnam)": {
+        "fetched": 30,
+        "qualified": 0
+      },
+      "VnExpress English - Business (Vietnam)": {
+        "fetched": 30,
+        "qualified": 0
+      },
+      "VnExpress - Kinh doanh (Vietnamese RSS)": {
+        "fetched": 30,
+        "qualified": 0
+      },
+      "VietnamNet - Kinh doanh (RSS)": {
+        "fetched": 30,
+        "qualified": 0
+      },
+      "Kapital.kz - Business news (RSS)": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "The Astana Times (RSS)": {
+        "fetched": 10,
+        "qualified": 0
+      },
+      "Mining.com - All news": {
+        "fetched": 30,
+        "qualified": 0
+      },
+      "Mining.com - Uranium": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "Mining.com - Copper": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "Mining.com - Rare Earth": {
+        "fetched": 2,
+        "qualified": 0
+      },
+      "Mining.com - Nickel": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "Mining.com - Cobalt": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "Mining.com - Tungsten": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "Mining.com - Critical Minerals (category)": {
+        "fetched": 30,
+        "qualified": 1
+      },
+      "news.mn - Mongolia news (RSS)": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "Mongolian Mining Journal - English": {
+        "fetched": 15,
+        "qualified": 4
+      },
+      "Mongolia Weekly (English newsletter)": {
+        "fetched": 19,
+        "qualified": 1
+      },
+      "AKIPress (Central Asia 5 countries)": {
+        "fetched": 20,
+        "qualified": 0
+      },
+      "Kursiv Media - English (Kazakhstan)": {
+        "fetched": 30,
+        "qualified": 1
+      },
+      "The Astana Times (Kazakhstan)": {
+        "fetched": 10,
+        "qualified": 0
+      },
+      "Gazeta.uz - English (Uzbekistan)": {
+        "fetched": 20,
+        "qualified": 0
+      },
+      "UZ Daily - English (Uzbekistan)": {
+        "fetched": 20,
+        "qualified": 0
+      },
+      "World Nuclear News (uranium/nuclear)": {
+        "fetched": 30,
+        "qualified": 1
+      },
+      "Capmad - Africa Mining (English)": {
+        "fetched": 0,
+        "qualified": 0
+      },
+      "Mongabay - Conservation News": {
+        "fetched": 30,
+        "qualified": 0
+      }
+    },
+    "ledger_excluded": 14,
+    "madini_pages_merged": 1
+  },
+  "total": 18,
+  "articles": [
+    {
+      "id": "4f767f78",
+      "title": "Berlaku 1 Januari 2027, DSI Pungut Biaya Rp2,5 Juta dan 0,5% Nilai Ekspor Batu Bara, Sawit, dan Ferroalloy",
+      "url": "https://tambang.co.id/berlaku-1-januari-2027-dsi-pungut-biaya-rp2-5-juta-dan-0-5-nilai-ekspor-batu-bara-sawit-dan-ferroalloy/",
+      "source": "Tambang.co.id (RSS)",
+      "source_language": "id",
+      "country": "Indonesia",
+      "tier_weight": 3,
+      "summary_raw": "<h1 id=\"id\"></h1><p><strong>Jakarta, TAMBANG</strong> &#x2013; PT Danantara Sumberdaya Indonesia (Persero) (DSI) akan mulai menerapkan tarif layanan ekspor batu bara, kelapa sawit, dan paduan besi (ferroalloy) pada 1 Januari 2027. Tarif tersebut terdiri atas biaya kontrak sebesar Rp2,5 juta dan biaya variabel sebesar 0,50% dari nilai ekspor <em>free on board</em> (FOB)</p>",
+      "published": "Wed, 23 Dec 2026 04:02:46 GMT",
+      "score": 16,
+      "card_id": "c226e304b77e",
+      "resolved_url": "https://tambang.co.id/berlaku-1-januari-2027-dsi-pungut-biaya-rp2-5-juta-dan-0-5-nilai-ekspor-batu-bara-sawit-dan-ferroalloy",
+      "gnews_url": null,
+      "body_status": "full",
+      "body_chars": 2706,
+      "body_sha256": "2d850fdd342a9c1030443b9b0992a57725397d64dc51a9a2c291b58cd0301bb3",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-23",
+      "quotes": [
+        "Tarif tersebut terdiri atas biaya kontrak sebesar Rp2,5 juta dan biaya variabel sebesar 0,50% dari nilai ekspor free on board (FOB).",
+        "Pertama, biaya kontrak sebesar Rp2.500.000 yang dikenakan satu kali untuk setiap kontrak penjualan yang diterima setelah melalui proses validasi DSI."
+      ],
+      "resolve_method": "direct"
+    },
+    {
+      "id": "a27adfac",
+      "title": "Investasi Mineral dan Logam Dasar Padat Modal, Penyerapan Tenaga Kerja Hanya 2,9%",
+      "url": "https://nikel.co.id/2026/12/25/investasi-mineral-dan-logam-dasar-padat-modal-penyerapan-tenaga-kerja-hanya-29/",
+      "source": "Nikel.co.id (RSS)",
+      "source_language": "id",
+      "country": "Indonesia",
+      "tier_weight": 3,
+      "summary_raw": "NIKEL.CO.ID, JAKARTA — Besarnya investasi yang masuk ke sektor mineral dan logam dasar belum sebanding dengan kemampuan sektor tersebut dalam menyerap tenaga kerja. Karakter industri yang padat modal membuat kontribusinya terhadap penyerapan tenaga kerja relatif terbatas, meskipun sektor ini menjadi salah satu tujuan investasi di Indonesia. Direktur Program Institute for Development of Economics and Finance [&#8230;]",
+      "published": "Thu, 24 Dec 2026 21:03:05 +0000",
+      "score": 16,
+      "card_id": "d5ecb1d7f15d",
+      "resolved_url": "https://nikel.co.id/2026/12/25/investasi-mineral-dan-logam-dasar-padat-modal-penyerapan-tenaga-kerja-hanya-29",
+      "gnews_url": null,
+      "body_status": "partial",
+      "body_chars": 414,
+      "body_sha256": "c13eda382eb0faa65470e8bbe8184fa6b4126c0d05e56a2d40ba5215ccfa5434",
+      "body_source": "rss_summary",
+      "block_type": "bot_block",
+      "extracted_date": null,
+      "quotes": [
+        "NIKEL.CO.ID, JAKARTA — Besarnya investasi yang masuk ke sektor mineral dan logam dasar belum sebanding dengan kemampuan sektor tersebut dalam menyerap tenaga kerja."
+      ],
+      "resolve_method": "direct"
+    },
+    {
+      "id": "9e1e380b",
+      "title": "ESDM: Transparansi Rantai Pasok Mineral Penting untuk Kawal Transisi Energi",
+      "url": "https://nikel.co.id/2026/12/24/esdm-transparansi-rantai-pasok-mineral-penting-untuk-kawal-transisi-energi/",
+      "source": "Nikel.co.id (RSS)",
+      "source_language": "id",
+      "country": "Indonesia",
+      "tier_weight": 3,
+      "summary_raw": "NIKEL.CO.ID, JAKARTA — Meningkatnya kebutuhan mineral strategis untuk mendukung transisi energi perlu diimbangi dengan transparansi rantai pasok dan penguatan tata kelola industri ekstraktif. Keterbukaan informasi mulai dari perizinan, kepemilikan perusahaan, produksi, hingga penerimaan negara menjadi penting untuk memastikan peningkatan investasi mineral memberikan manfaat ekonomi, sosial, dan lingkungan bagi Indonesia. Kepala Pusat Data dan Teknologi Informasi [&#8230;]",
+      "published": "Thu, 24 Dec 2026 11:20:39 +0000",
+      "score": 16,
+      "card_id": "72f1a78b7239",
+      "resolved_url": "https://nikel.co.id/2026/12/24/esdm-transparansi-rantai-pasok-mineral-penting-untuk-kawal-transisi-energi",
+      "gnews_url": null,
+      "body_status": "partial",
+      "body_chars": 470,
+      "body_sha256": "b757b711903dd2a3955e379781b8aa9ce8887b79acea0bc280c5cee1267d0b46",
+      "body_source": "rss_summary",
+      "block_type": "bot_block",
+      "extracted_date": null,
+      "quotes": [
+        "NIKEL.CO.ID, JAKARTA — Meningkatnya kebutuhan mineral strategis untuk mendukung transisi energi perlu diimbangi dengan transparansi rantai pasok dan penguatan tata kelola industri ekstraktif."
+      ],
+      "resolve_method": "direct"
+    },
+    {
+      "id": "1ea347ae",
+      "title": "Bina 1.700 Sekolah, United Tractors Raih Apresiasi dari Kemendikdasmen RI",
+      "url": "https://tambang.co.id/bina-1-700-sekolah-united-tractors-raih-apresiasi-dari-kemendikdasmen-ri/",
+      "source": "Tambang.co.id (RSS)",
+      "source_language": "id",
+      "country": "Indonesia",
+      "tier_weight": 3,
+      "summary_raw": "<p><strong>Jakarta, TAMBANG </strong>- PT United Tractors Tbk (UT) menerima apresiasi Kemitraan Industri dari Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) Republik Indonesia (RI).</p><p>UT memperoleh apresiasi atas kontribusinya dalam mendukung pembinaan lebih dari 1.700 sekolah melalui program SOBAT. Melalui 14 program yang dijalankan, SOBAT menghadirkan berbagai inisiatif pengembangan kompetensi dan peningkatan</p>",
+      "published": "Tue, 22 Dec 2026 05:15:53 GMT",
+      "score": 13,
+      "card_id": "1cae0cbee694",
+      "resolved_url": "https://tambang.co.id/bina-1-700-sekolah-united-tractors-raih-apresiasi-dari-kemendikdasmen-ri",
+      "gnews_url": null,
+      "body_status": "full",
+      "body_chars": 2693,
+      "body_sha256": "715f9f7fcb7e39827eb5c4459f05c535a4c80177a491e566b1d0e48e42208ab5",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-22",
+      "quotes": [
+        "“Ke depannya, UT akan terus mendorong kontribusi dunia usaha dan dunia industri dalam menciptakan ekosistem pendidikan vokasi yang relevan dengan perkembangan teknologi serta kebutuhan dunia kerja,” imbuhnya."
+      ],
+      "resolve_method": "direct"
+    },
+    {
+      "id": "f0e5f766",
+      "title": "Kazakhstan, USA sign SMR agreements",
+      "url": "https://www.world-nuclear-news.org/articles/kazakhstan-usa-sign-smr-agreements",
+      "source": "World Nuclear News (uranium/nuclear)",
+      "source_language": "en",
+      "country": "Kazakhstan",
+      "tier_weight": 5,
+      "summary_raw": "Kazakhstan's national atomic company Kazatomprom has signed a multi-year uranium supply agreement with US small modular reactor company Kairos Power, and US and Kazakh agencies have agreed to work together to assess the future role of SMRs in Kazakhstan.<br />\n&nbsp;",
+      "published": "Wed, 16 Dec 2026 12:38:45 GMT",
+      "score": 13,
+      "card_id": "653d5b462e9e",
+      "resolved_url": "https://world-nuclear-news.org/articles/kazakhstan-usa-sign-smr-agreements",
+      "gnews_url": null,
+      "body_status": "full",
+      "body_chars": 4223,
+      "body_sha256": "c32a79e52fb16cb1d8ef05b60e2fd467854c539767ecf730b4a9a7e71178bc59",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-16",
+      "quotes": [
+        "This uranium will be sufficient to fuel our first 500 MW of capacity through 2037 and enable our future commercial scale-up.\"",
+        "\"The agreement with Kairos Power will enable us to become one of the first uranium suppliers for this new segment of the US market,\" he said."
+      ],
+      "resolve_method": "direct"
+    },
+    {
+      "id": "a2233ce0",
+      "title": "First reference genome for Caspian seal created by Kazakh researchers",
+      "url": "https://kz.kursiv.media/en/2026-12-26/engk-yeri-first-reference-genome-for-caspian-seal-created-by-kazakhstani-researchers/?utm_source=rss&utm_medium=rss&utm_campaign=engk-yeri-first-reference-genome-for-caspian-seal-created-by-kazakhstani-researchers",
+      "source": "Kursiv Media - English (Kazakhstan)",
+      "source_language": "en",
+      "country": "Kazakhstan",
+      "tier_weight": 5,
+      "summary_raw": "Scientists in Kazakhstan have achieved a global first by producing a platinum-standard reference genome for the Caspian seal, the highest quality grade in genome assembly. The findings could help advance efforts to conserve and restore the population of this endangered species. According to the Ministry of Science, the project was carried out by researchers at ...",
+      "published": "Fri, 25 Dec 2026 19:01:00 +0000",
+      "score": 12,
+      "card_id": "1000daf094b7",
+      "resolved_url": "https://kz.kursiv.media/en/2026-12-26/engk-yeri-first-reference-genome-for-caspian-seal-created-by-kazakhstani-researchers",
+      "gnews_url": null,
+      "body_status": "full",
+      "body_chars": 2348,
+      "body_sha256": "2139f72083dabd78d136e6c52e4bde3bc713507e0119e287b22d476d788eb4e3",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-26",
+      "quotes": [
+        "According to Kazakhstan’s updated Red Book, the Caspian seal population has declined by as much as 90% since the beginning of the 20th century, according to some estimates."
+      ],
+      "resolve_method": "direct"
+    },
+    {
+      "id": "c5a45d8d2fe8",
+      "title": "Baterai Mobil Listrik China Beralih ke LFP, Apa Dampaknya bagi Hilirisasi Nikel Indonesia? - Arusbawah.co",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS212b1NVa0ppYzZwTTVFNDJjRlFIeVloYVI5LTBpY0JaME53TGpsV3lBQnZvaXJzMEJaX2VFeU1CWlZsLXNCaWJhSTIxVnBnaTdLYWgxaTBOdWdiQ011X05uV3NuOEEyaUxqNnZVT1dQMEFFM2VjSzBqVUVaODA2dFJhZnJwbU5SMFdTNmtjTDdsT1dDWUpfUXdnSHpkTERDYWt1eW42eDNhRVZhQXc?oc=5",
+      "source": "Google News (ID:id)",
+      "source_language": "id",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQS212b1NVa0ppYzZwTTVFNDJjRlFIeVloYVI5LTBpY0JaME53TGpsV3lBQnZvaXJzMEJaX2VFeU1CWlZsLXNCaWJhSTIxVnBnaTdLYWgxaTBOdWdiQ011X05uV3NuOEEyaUxqNnZVT1dQMEFFM2VjSzBqVUVaODA2dFJhZnJwbU5SMFdTNmtjTDdsT1dDWUpfUXdnSHpkTERDYWt1eW42eDNhRVZhQXc?oc=5\" target=\"_blank\">Baterai Mobil Listrik China Beralih ke LFP, Apa Dampaknya bagi Hilirisasi Nikel Indonesia?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arusbawah.co</font>",
+      "published": "2026-12-04",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Indonesia hilirisasi nikel",
+      "country": "Indonesia",
+      "score": 12,
+      "card_id": "df304101a7c1",
+      "resolved_url": "https://arusbawah.co/baterai-mobil-listrik-china-beralih-ke-lfp-apa-dampaknya-bagi-hilirisasi-nikel-indonesia",
+      "gnews_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS212b1NVa0ppYzZwTTVFNDJjRlFIeVloYVI5LTBpY0JaME53TGpsV3lBQnZvaXJzMEJaX2VFeU1CWlZsLXNCaWJhSTIxVnBnaTdLYWgxaTBOdWdiQ011X05uV3NuOEEyaUxqNnZVT1dQMEFFM2VjSzBqVUVaODA2dFJhZnJwbU5SMFdTNmtjTDdsT1dDWUpfUXdnSHpkTERDYWt1eW42eDNhRVZhQXc?oc=5",
+      "body_status": "title_only",
+      "body_chars": 0,
+      "body_sha256": null,
+      "body_source": "none",
+      "block_type": "bot_block",
+      "extracted_date": null,
+      "quotes": [],
+      "resolve_method": "decoder"
+    },
+    {
+      "id": "21e3e10a6f95",
+      "title": "Clarification On Mining In Protected Areas, The Kigosi Area And The Participation Of Small-Scale Miners",
+      "url": "https://www.madini.go.tz/news/clarification-on-mining-in-protected-areas-the-kigosi-area-and-the-participation-of-small-scale-miners",
+      "source": "Wizara ya Madini (광물부 본문)",
+      "source_language": "sw",
+      "country": "Tanzania",
+      "tier_weight": 5,
+      "summary_raw": "The Government, through the Ministry of Minerals, wishes to provide a detailed explanation to the public and the media following recent allegations circulating about the issuance of mining licences in connection with the\ninvasion or sale of national parks, game reserves and forest reserves\n.\nThis statement aims to clarify the historical facts, the legal foundations, and the measures that the Government continues to take to manage mineral resources, protect the environment and benefit Tanzanians, particularly small scale miners.\nHistory and Process of the Kigosi Area\nMining activities in the Kigosi area did not begin under the\nSixth Phase Government\nalone. They have a long history spanning several government administrations.\nOfficial records show that in\n2013, during the Fourth Phase Government\n, a gold mining licence was issued to Tanzam Company. However, the exercise of mining rights depended on the completion of procedures concerning the status and use of the area. In\n2018, during the Fifth Phase Government\n, a process began to find ways of formalising small scale mining activities and resolving the conflict between economic activities and conservation.\nThe process continued under the Sixth Phase Government until\n27 June 2023\n, when Parliament approved the revocation of Kigosi's national park status, covering an area of\n7,460 square kilometres\n, to facilitate the establishment of Kigosi Forest Reserve.\nThe decision was made in accordance with the procedure set out under\nSection 4 of the National Parks Act, Chapter 282\n. However, it should be understood that this change of status did not grant blanket permission to mine throughout the entire area. All activities must take place only in authorised locations, with valid mineral licences, the relevant consents and permits, and in compliance with environmental requirements.\nImplementation of Block Allocation in Kigosi (Block A)\nThe Ministry of Minerals, the Ministry of Natural Resources and Tourism, and the Mining Commission established a special committee to determine a procedure for developing mining activities in the Kigosi area.\nOn\n3 December 2024\n, the Mining Commission requested the Geita Regional Commissioner to oversee the licensing exercise. During a meeting held on\n16 December 2024\n, it was decided to divide the area into\nBlock A and Block B\n, beginning the exercise with Block A.\nThe block allocation process was carried out with a high degree of transparency.\nOn\n20 December 2024\n, an announcement inviting applications for\nPrimary Mining Licences (PMLs)\nwas issued for\n2,381 blocks\nlocated in Block A.\nFrom\n21 December 2024 to 3 January 2025\n, the Government received applications covering a total of\n21,090 requested areas\n.\nFollowing this, meetings of the block allocation committee were convened and held on\n10 and 13 January 2025\n. On\n20 January 2025\n, the names of those selected to proceed with licence applications through the Mining Commission were announced.\nThe filling in of forms and ent",
+      "published": "2026-12-21",
+      "score": 12,
+      "source_type": "html_page",
+      "priority_boost": 3
+    },
+    {
+      "id": "a24825ab",
+      "title": "PLN EPI Pastikan Pasokan Batubara Untuk Pembangkit Selama NATARU Aman",
+      "url": "https://tambang.co.id/pln-epi-pastikan-pasokan-batubara-untuk-pembangkit-selama-nataru-aman/",
+      "source": "Tambang.co.id (RSS)",
+      "source_language": "id",
+      "country": "Indonesia",
+      "tier_weight": 3,
+      "summary_raw": "<p>Jakarta,TAMBANG, PT PLN Energi Primer Indonesia (PLN EPI) memastikan koordinasi dan kesiapan pasokan energi primer untuk pembangkit listrik PLN Group selama periode Natal 2026 dan Tahun Baru 2027 (Nataru). Hal ini dilakukan guna menjaga keandalan sistem kelistrikan nasional.</p><p>Berdasarkan pemantauan per 24 Desember 2026, ketersediaan batubara di tiga wilayah</p>",
+      "published": "Sat, 26 Dec 2026 04:17:48 GMT",
+      "score": 11,
+      "card_id": "8ad478e70d19",
+      "resolved_url": "https://tambang.co.id/pln-epi-pastikan-pasokan-batubara-untuk-pembangkit-selama-nataru-aman",
+      "gnews_url": null,
+      "body_status": "full",
+      "body_chars": 3213,
+      "body_sha256": "2ad730d1927a8cc2f7a31fcd07e3d30ba56edc2f02237c5ad22461b3bbcfd934",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-26",
+      "quotes": [
+        "Jakarta,TAMBANG, PT PLN Energi Primer Indonesia (PLN EPI) memastikan koordinasi dan kesiapan pasokan energi primer untuk pembangkit listrik PLN Group selama periode Natal 2026 dan Tahun Baru 2027 (Nataru)."
+      ],
+      "resolve_method": "direct"
+    },
+    {
+      "id": "dd06e122",
+      "title": "ANTAM Raih Opini Kualitas Tinggi dalam Penilaian Ombudsman RI 2026",
+      "url": "https://tambang.co.id/antam-raih-opini-kualitas-tinggi-dalam-penilaian-ombudsman-ri-2026/",
+      "source": "Tambang.co.id (RSS)",
+      "source_language": "id",
+      "country": "Indonesia",
+      "tier_weight": 3,
+      "summary_raw": "<p><strong>Jakarta, TAMBANG</strong> &#x2013; PT ANTAM (Persero) Tbk (ANTAM) meraih Opini Kualitas Tinggi dalam Penilaian Maladministrasi Penyelenggaraan Pelayanan Publik Tahun 2026 oleh Ombudsman Republik Indonesia. </p><p>ANTAM menjadi satu dari tujuh institusi yang memperoleh kategori tersebut dari total 17 BUMN dan Perguruan Tinggi Negeri Badan Hukum (PTN-BH) yang masuk dalam kelompok</p>",
+      "published": "Mon, 21 Dec 2026 10:42:39 GMT",
+      "score": 10,
+      "card_id": "4b5e2399a3f3",
+      "resolved_url": "https://tambang.co.id/antam-raih-opini-kualitas-tinggi-dalam-penilaian-ombudsman-ri-2026",
+      "gnews_url": null,
+      "body_status": "full",
+      "body_chars": 3691,
+      "body_sha256": "7dbbae0600f6a57dfafb55097b62bf061927cf9148b2aac7b31f363abc1e3c80",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-21",
+      "quotes": [
+        "Jakarta, TAMBANG – PT ANTAM (Persero) Tbk (ANTAM) meraih Opini Kualitas Tinggi dalam Penilaian Maladministrasi Penyelenggaraan Pelayanan Publik Tahun 2026 oleh Ombudsman Republik Indonesia."
+      ],
+      "resolve_method": "direct"
+    },
+    {
+      "id": "f82462f95bac",
+      "title": "Hilirisasi Nikel Indonesia: Siapa Untung, Siapa Menanggung? - NU Online",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWS1RU2JYcXZTbDg4UnZ6X3lWMXR6OWdQTDBqdmd6dUl0VjIwN2k0eGh2Wi11Y0UtTXoza1Z1UHVqcDVtYVg1OTQwVUdyWjdqLTQzS2E4X0N5Q1dGcTJidUFJTHpqaWtEalByMnZ2U1RYWUNTQjNsMW1pN1RUNFNwZ0dkNW1QMkNndWRGZVZ6ak9Dd2vSAZgBQVVfeXFMUHpuakc3ZlFwM0hSM05zS3VyckxoRDYydG5pMnF2R2JtOVM3WUZkTW9NUWJudVJtMUlMRXpwN2JsRFFTUXgydlVLeGpSVFI3SUYxaXZqSnBGMzBaZHJKNndIUlp0aFkzOUFUbDQ1djhReWpEN1FrUzVKb21oLXphRlV6emtzcVhmSG54b0R6d1RORUF1eFdSTGo?oc=5",
+      "source": "Google News (ID:id)",
+      "source_language": "id",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPWS1RU2JYcXZTbDg4UnZ6X3lWMXR6OWdQTDBqdmd6dUl0VjIwN2k0eGh2Wi11Y0UtTXoza1Z1UHVqcDVtYVg1OTQwVUdyWjdqLTQzS2E4X0N5Q1dGcTJidUFJTHpqaWtEalByMnZ2U1RYWUNTQjNsMW1pN1RUNFNwZ0dkNW1QMkNndWRGZVZ6ak9Dd2vSAZgBQVVfeXFMUHpuakc3ZlFwM0hSM05zS3VyckxoRDYydG5pMnF2R2JtOVM3WUZkTW9NUWJudVJtMUlMRXpwN2JsRFFTUXgydlVLeGpSVFI3SUYxaXZqSnBGMzBaZHJKNndIUlp0aFkzOUFUbDQ1djhReWpEN1FrUzVKb21oLXphRlV6emtzcVhmSG54b0R6d1RORUF1eFdSTGo?oc=5\" target=\"_blank\">Hilirisasi Nikel Indonesia: Siapa Untung, Siapa Menanggung?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NU Online</font>",
+      "published": "2026-12-24",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Indonesia hilirisasi nikel",
+      "country": "Indonesia",
+      "score": 9,
+      "card_id": "c971cce1c63b",
+      "resolved_url": "https://nu.or.id/opini/hilirisasi-nikel-indonesia-siapa-untung-siapa-menanggung-Lukwt",
+      "gnews_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWS1RU2JYcXZTbDg4UnZ6X3lWMXR6OWdQTDBqdmd6dUl0VjIwN2k0eGh2Wi11Y0UtTXoza1Z1UHVqcDVtYVg1OTQwVUdyWjdqLTQzS2E4X0N5Q1dGcTJidUFJTHpqaWtEalByMnZ2U1RYWUNTQjNsMW1pN1RUNFNwZ0dkNW1QMkNndWRGZVZ6ak9Dd2vSAZgBQVVfeXFMUHpuakc3ZlFwM0hSM05zS3VyckxoRDYydG5pMnF2R2JtOVM3WUZkTW9NUWJudVJtMUlMRXpwN2JsRFFTUXgydlVLeGpSVFI3SUYxaXZqSnBGMzBaZHJKNndIUlp0aFkzOUFUbDQ1djhReWpEN1FrUzVKb21oLXphRlV6emtzcVhmSG54b0R6d1RORUF1eFdSTGo?oc=5",
+      "body_status": "full",
+      "body_chars": 6329,
+      "body_sha256": "1d0a10b71147c88252bd3b1db448080cd10de1eec911ac9f049b303a70228e75",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-24",
+      "quotes": [
+        "Indonesia menghasilkan sekitar 2,6 juta ton nikel tambang pada 2025, atau sekitar dua pertiga produksi dunia menurut USGS.",
+        "Ekspor produk terkait nikel mencapai sekitar 34 miliar dolar AS pada 2025, padahal ekspor bijih sebelum dilarang hanya sekitar 1 miliar dolar AS per tahun."
+      ],
+      "resolve_method": "decoder"
+    },
+    {
+      "id": "8b137667d7c4",
+      "title": "Prabowo Bangun 19 Megaproyek Hilirisasi RI, dari Bauksit-Pengganti LPG - CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmNqbHRoeDh2Z01OYXZhbmlvaU9OMUhSNExqdXlOSE5YV3ZXVHo2S1ZLNTdhT2xYZGdPVXhZclVMZlpYRm1DNHJtMDJWc0tRUGpfalVLYm5Ib2l5SVljckN0QjBXQTV0cEdaQmFrVzBlWm5LNlhuZzk0dzcwVTZUSlBNSXRtcXpWMHV0ZjdvM21WUmlwR1F2NzJsOTkxVmprbUNia1RQal96OWNYakd2QVJ0WXlZUkRLTW13R1VJeXl6ckFRN1pn0gHMAUFVX3lxTFAyc2djb2dZVWxzX2lET2V5ZUw4akhtTUxUVGRNbE11NXpyeFZOVEdFaWlPNGw3d2JlZFZTUjRfUU54OTRNTHdmY3lvMkYtZW1vOUxYSmpMSkt3bkZkVnJaNDczdzgxN3FkRmU1d1R6SFc0Qmowb1BqRzNrUHc5LVZPTEhpR2RpR1c0R1lVQjRZVUdJSE54R2NFSUx0djIyMXlGQmFpc1dMc25SbFhXdHFsUENwTDBBZW50WUpVbUlaLVc0Tm5PbGRpa0tuWQ?oc=5",
+      "source": "Google News (ID:id)",
+      "source_language": "id",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmNqbHRoeDh2Z01OYXZhbmlvaU9OMUhSNExqdXlOSE5YV3ZXVHo2S1ZLNTdhT2xYZGdPVXhZclVMZlpYRm1DNHJtMDJWc0tRUGpfalVLYm5Ib2l5SVljckN0QjBXQTV0cEdaQmFrVzBlWm5LNlhuZzk0dzcwVTZUSlBNSXRtcXpWMHV0ZjdvM21WUmlwR1F2NzJsOTkxVmprbUNia1RQal96OWNYakd2QVJ0WXlZUkRLTW13R1VJeXl6ckFRN1pn0gHMAUFVX3lxTFAyc2djb2dZVWxzX2lET2V5ZUw4akhtTUxUVGRNbE11NXpyeFZOVEdFaWlPNGw3d2JlZFZTUjRfUU54OTRNTHdmY3lvMkYtZW1vOUxYSmpMSkt3bkZkVnJaNDczdzgxN3FkRmU1d1R6SFc0Qmowb1BqRzNrUHc5LVZPTEhpR2RpR1c0R1lVQjRZVUdJSE54R2NFSUx0djIyMXlGQmFpc1dMc25SbFhXdHFsUENwTDBBZW50WUpVbUlaLVc0Tm5PbGRpa0tuWQ?oc=5\" target=\"_blank\">Prabowo Bangun 19 Megaproyek Hilirisasi RI, dari Bauksit-Pengganti LPG</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC Indonesia</font>",
+      "published": "2026-12-24",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Indonesia hilirisasi nikel",
+      "country": "Indonesia",
+      "score": 9,
+      "card_id": "4180727d0dd7",
+      "resolved_url": "https://cnbcindonesia.com/news/20261224093732-4-796982/prabowo-bangun-19-megaproyek-hilirisasi-ri-dari-bauksit-pengganti-lpg",
+      "gnews_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmNqbHRoeDh2Z01OYXZhbmlvaU9OMUhSNExqdXlOSE5YV3ZXVHo2S1ZLNTdhT2xYZGdPVXhZclVMZlpYRm1DNHJtMDJWc0tRUGpfalVLYm5Ib2l5SVljckN0QjBXQTV0cEdaQmFrVzBlWm5LNlhuZzk0dzcwVTZUSlBNSXRtcXpWMHV0ZjdvM21WUmlwR1F2NzJsOTkxVmprbUNia1RQal96OWNYakd2QVJ0WXlZUkRLTW13R1VJeXl6ckFRN1pn0gHMAUFVX3lxTFAyc2djb2dZVWxzX2lET2V5ZUw4akhtTUxUVGRNbE11NXpyeFZOVEdFaWlPNGw3d2JlZFZTUjRfUU54OTRNTHdmY3lvMkYtZW1vOUxYSmpMSkt3bkZkVnJaNDczdzgxN3FkRmU1d1R6SFc0Qmowb1BqRzNrUHc5LVZPTEhpR2RpR1c0R1lVQjRZVUdJSE54R2NFSUx0djIyMXlGQmFpc1dMc25SbFhXdHFsUENwTDBBZW50WUpVbUlaLVc0Tm5PbGRpa0tuWQ?oc=5",
+      "body_status": "full",
+      "body_chars": 9650,
+      "body_sha256": "05350e4769cd6e4856cf7f0d73ba4cadc3d3e8128aec8b7c5a1e3e2df26b349f",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-24",
+      "quotes": [
+        "Selanjutnya, pada April 2026, Prabowo meresmikan pembangunan 13 proyek hilirisasi fase kedua dengan estimasi nilai investasi mencapai Rp116 triliun.",
+        "Rosan mengungkapkan investasi hilirisasi pada 2025 menyumbang 30% dari total investasi nasional."
+      ],
+      "resolve_method": "decoder"
+    },
+    {
+      "id": "16694e1a6a59",
+      "title": "Hilirisasi Nikel Perlu Sinkronisasi Investasi, RKAB, dan Pasokan Bijih - Media Nikel Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZzdnV2xEQTVIdlJEU2VHNWNaTEo3Y1NnbXdBeWRSTXlOUFVETFJPc1N6S0lzcmNORnE2Z2dyQXpWLXZKa0FQcE9PLVVJT0NRend0RHE1Y21TNXNBN1JNVUtYQ1BtZFhhU3FzSGFzUXNJNWltMFBzM1BwdWI2VmMzbjdLZXJTMk1QNTk2cTFYV1FqNnFIUDZfSzVMd3lUS09yTXc?oc=5",
+      "source": "Google News (ID:id)",
+      "source_language": "id",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQZzdnV2xEQTVIdlJEU2VHNWNaTEo3Y1NnbXdBeWRSTXlOUFVETFJPc1N6S0lzcmNORnE2Z2dyQXpWLXZKa0FQcE9PLVVJT0NRend0RHE1Y21TNXNBN1JNVUtYQ1BtZFhhU3FzSGFzUXNJNWltMFBzM1BwdWI2VmMzbjdLZXJTMk1QNTk2cTFYV1FqNnFIUDZfSzVMd3lUS09yTXc?oc=5\" target=\"_blank\">Hilirisasi Nikel Perlu Sinkronisasi Investasi, RKAB, dan Pasokan Bijih</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Media Nikel Indonesia</font>",
+      "published": "2026-12-21",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Indonesia hilirisasi nikel",
+      "country": "Indonesia",
+      "score": 8,
+      "card_id": "c13715e11fd1",
+      "resolved_url": "https://nikel.co.id/2026/12/21/hilirisasi-nikel-perlu-sinkronisasi-investasi-rkab-dan-pasokan-bijih",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZzdnV2xEQTVIdlJEU2VHNWNaTEo3Y1NnbXdBeWRSTXlOUFVETFJPc1N6S0lzcmNORnE2Z2dyQXpWLXZKa0FQcE9PLVVJT0NRend0RHE1Y21TNXNBN1JNVUtYQ1BtZFhhU3FzSGFzUXNJNWltMFBzM1BwdWI2VmMzbjdLZXJTMk1QNTk2cTFYV1FqNnFIUDZfSzVMd3lUS09yTXc?oc=5",
+      "body_status": "title_only",
+      "body_chars": 0,
+      "body_sha256": null,
+      "body_source": "none",
+      "block_type": "bot_block",
+      "extracted_date": null,
+      "quotes": [],
+      "resolve_method": "decoder"
+    },
+    {
+      "id": "79b277147326",
+      "title": "Kawasan Industri Nikel Masih Bergantung pada Batu Bara, Ini Risiko bagi Hilirisasi Indonesia - Arusbawah.co",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXFoRlNKbFBwbWFSWWlSbDNXNUF5aVV5RXJLUVhwMFQwOEQ0R3hFUTV3WkpqSlZxMHhNbTJSUkwwczU0eHhHVXV2ZHpRQVV2TnpQSmpQd2Q4a1o5bHFGcHAxOHFrZ01semo3TlY2dHFkc09YdWw1b0hCdGdjWWlVUVNkSzdSaF9OWHlDMUIwWmVzS2RoV25lVVNObG9RaS1XUlVIV3JTMDlwQ3VEZFhNaTRn?oc=5",
+      "source": "Google News (ID:id)",
+      "source_language": "id",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXFoRlNKbFBwbWFSWWlSbDNXNUF5aVV5RXJLUVhwMFQwOEQ0R3hFUTV3WkpqSlZxMHhNbTJSUkwwczU0eHhHVXV2ZHpRQVV2TnpQSmpQd2Q4a1o5bHFGcHAxOHFrZ01semo3TlY2dHFkc09YdWw1b0hCdGdjWWlVUVNkSzdSaF9OWHlDMUIwWmVzS2RoV25lVVNObG9RaS1XUlVIV3JTMDlwQ3VEZFhNaTRn?oc=5\" target=\"_blank\">Kawasan Industri Nikel Masih Bergantung pada Batu Bara, Ini Risiko bagi Hilirisasi Indonesia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arusbawah.co</font>",
+      "published": "2026-12-21",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Indonesia hilirisasi nikel",
+      "country": "Indonesia",
+      "score": 8,
+      "card_id": "9f9e0ac98925",
+      "resolved_url": "https://arusbawah.co/kawasan-industri-nikel-masih-bergantung-pada-batu-bara-ini-risiko-bagi-hilirisasi-indonesia",
+      "gnews_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXFoRlNKbFBwbWFSWWlSbDNXNUF5aVV5RXJLUVhwMFQwOEQ0R3hFUTV3WkpqSlZxMHhNbTJSUkwwczU0eHhHVXV2ZHpRQVV2TnpQSmpQd2Q4a1o5bHFGcHAxOHFrZ01semo3TlY2dHFkc09YdWw1b0hCdGdjWWlVUVNkSzdSaF9OWHlDMUIwWmVzS2RoV25lVVNObG9RaS1XUlVIV3JTMDlwQ3VEZFhNaTRn?oc=5",
+      "body_status": "title_only",
+      "body_chars": 0,
+      "body_sha256": null,
+      "body_source": "none",
+      "block_type": "bot_block",
+      "extracted_date": null,
+      "quotes": [],
+      "resolve_method": "decoder"
+    },
+    {
+      "id": "e1f6b4ee759e",
+      "title": "Video: Urgensi Pengembangan Logam Tanah Jarang - Hilirisasi Timah RI - CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQjc4V28xMU1RS05DR2czUzVqNXdUYjVoQkxTOHQ2RzNRSWhybXpmaGw2WFFaMXpVVjFvdlhFMUdtU1NNNW5PblljT2w1Rk5tNzVweTVudGdlTFVYV1hZR0hJd1JmODZOeVNqYnJBNWVBeHRtVkNnQWVkck50ZV9VVFdLU3FNX2NjdmxJdXlIbV9hLWYzbzhhRm5tNVpTQmltbmZMRUR5TzMyb0VscnJtTWVFUzBSY0RkYkhjU3MwcGxYcVk?oc=5",
+      "source": "Google News (ID:id)",
+      "source_language": "id",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQjc4V28xMU1RS05DR2czUzVqNXdUYjVoQkxTOHQ2RzNRSWhybXpmaGw2WFFaMXpVVjFvdlhFMUdtU1NNNW5PblljT2w1Rk5tNzVweTVudGdlTFVYV1hZR0hJd1JmODZOeVNqYnJBNWVBeHRtVkNnQWVkck50ZV9VVFdLU3FNX2NjdmxJdXlIbV9hLWYzbzhhRm5tNVpTQmltbmZMRUR5TzMyb0VscnJtTWVFUzBSY0RkYkhjU3MwcGxYcVk?oc=5\" target=\"_blank\">Video: Urgensi Pengembangan Logam Tanah Jarang - Hilirisasi Timah RI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC Indonesia</font>",
+      "published": "2026-12-20",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Indonesia hilirisasi nikel",
+      "country": "Indonesia",
+      "score": 8,
+      "card_id": "030b371298d6",
+      "resolved_url": "https://cnbcindonesia.com/news/20261207192409-8-791789/video-urgensi-pengembangan-logam-tanah-jarang--hilirisasi-timah-ri",
+      "gnews_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQjc4V28xMU1RS05DR2czUzVqNXdUYjVoQkxTOHQ2RzNRSWhybXpmaGw2WFFaMXpVVjFvdlhFMUdtU1NNNW5PblljT2w1Rk5tNzVweTVudGdlTFVYV1hZR0hJd1JmODZOeVNqYnJBNWVBeHRtVkNnQWVkck50ZV9VVFdLU3FNX2NjdmxJdXlIbV9hLWYzbzhhRm5tNVpTQmltbmZMRUR5TzMyb0VscnJtTWVFUzBSY0RkYkhjU3MwcGxYcVk?oc=5",
+      "body_status": "full",
+      "body_chars": 1627,
+      "body_sha256": "89ab9003fbb61c0a733be9273a2c131510620cff05577ff5e6dddf39de9261db",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-20",
+      "quotes": [
+        "Video: Urgensi Pengembangan Logam Tanah Jarang - Hilirisasi Timah RI",
+        "Seperti apa Komisi XII melihat potensi hingga strategi pengembangan industri tambang dan hilirisasi sebagai penopang pertumbuhan ekonomi RI?"
+      ],
+      "resolve_method": "decoder"
+    },
+    {
+      "id": "f0db7bc97e28",
+      "title": "[Initiatives] Initiatives of Hon Gai Coal Mine - Vinacomin honored by the Ministry of Industry and Trade - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUlVMzNaM1Rnb1dEaFVEY2FWTzNvSmItR2EzRC1fU241dWExSGx3d3pJX0ZpLXZjYTN0QlZJMEhPcE1IWFJ4ckZnRjh6b29MdGJBZjdfUVFsa0ExWU1adVJydVdDNEhOal8tZXl2SDl6Y3dnNDRXbjZhTlpfNTRpZ29LaTJJTUxWY204VHFobjZhby1aRVVYZkNjNXdqcU81Wkh0VlN5U1VYZURWUzJ5VDhVYzk?oc=5",
+      "source": "Google News (VN:en)",
+      "source_language": "en",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUlVMzNaM1Rnb1dEaFVEY2FWTzNvSmItR2EzRC1fU241dWExSGx3d3pJX0ZpLXZjYTN0QlZJMEhPcE1IWFJ4ckZnRjh6b29MdGJBZjdfUVFsa0ExWU1adVJydVdDNEhOal8tZXl2SDl6Y3dnNDRXbjZhTlpfNTRpZ29LaTJJTUxWY204VHFobjZhby1aRVVYZkNjNXdqcU81Wkh0VlN5U1VYZURWUzJ5VDhVYzk?oc=5\" target=\"_blank\">[Initiatives] Initiatives of Hon Gai Coal Mine - Vinacomin honored by the Ministry of Industry and Trade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "published": "2026-12-23",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Vinacomin coal mining",
+      "country": "Vietnam",
+      "score": 8,
+      "card_id": "dd521822de9f",
+      "resolved_url": "https://vietnam.vn/en/sang-kien-nhung-sang-kien-cua-tuyen-than-hon-gai-vinacomin-duoc-bo-cong-thuong-vinh-danh",
+      "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUlVMzNaM1Rnb1dEaFVEY2FWTzNvSmItR2EzRC1fU241dWExSGx3d3pJX0ZpLXZjYTN0QlZJMEhPcE1IWFJ4ckZnRjh6b29MdGJBZjdfUVFsa0ExWU1adVJydVdDNEhOal8tZXl2SDl6Y3dnNDRXbjZhTlpfNTRpZ29LaTJJTUxWY204VHFobjZhby1aRVVYZkNjNXdqcU81Wkh0VlN5U1VYZURWUzJ5VDhVYzk?oc=5",
+      "body_status": "full",
+      "body_chars": 7673,
+      "body_sha256": "d59014f88c7f231fcf2c5fabd6af96da08323e087012e17a75c930a46f6aca97",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-23",
+      "quotes": [
+        "Based on this experience, the technical team researched and installed a semi-automatic sampling system, allowing for sampling every 5–8 minutes, with a volume of 11–13 kg per sampling, without stopping the conveyor belt."
+      ],
+      "resolve_method": "decoder"
+    },
+    {
+      "id": "3bc68483dd93",
+      "title": "Kazakhstan extends US company's tungsten mining licences until 2050 - Kazakhstan Today",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzlCY1d5dmF3SFhJQi1xM056T3p6U3hpX1hTdWVXTTlaMVB3V0JBcExMdEpCd3ZabHpfOTh5VmlTWlJoZEo1WU1DRWJzb2RmZG55dWVidVRLRnRINjgtaXdjWXJYS3VBNGNzN19nWi1LLUsyMlpLR2VuUHBtbHlfcDlvZi1DZU1rUXRNWG8yQWIxcjNTdmFBYkFnU2dyM0p4eVQ2MQ?oc=5",
+      "source": "Google News (KZ:en)",
+      "source_language": "en",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzlCY1d5dmF3SFhJQi1xM056T3p6U3hpX1hTdWVXTTlaMVB3V0JBcExMdEpCd3ZabHpfOTh5VmlTWlJoZEo1WU1DRWJzb2RmZG55dWVidVRLRnRINjgtaXdjWXJYS3VBNGNzN19nWi1LLUsyMlpLR2VuUHBtbHlfcDlvZi1DZU1rUXRNWG8yQWIxcjNTdmFBYkFnU2dyM0p4eVQ2MQ?oc=5\" target=\"_blank\">Kazakhstan extends US company's tungsten mining licences until 2050</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kazakhstan Today</font>",
+      "published": "2026-12-24",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Kazakhstan tungsten deposit",
+      "country": "Kazakhstan",
+      "score": 8,
+      "card_id": "26f3d0e3b500",
+      "resolved_url": "https://kt.kz/eng/economy/kazakhstan_extends_us_company_s_tungsten_mining_licences_1378006056.html",
+      "gnews_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzlCY1d5dmF3SFhJQi1xM056T3p6U3hpX1hTdWVXTTlaMVB3V0JBcExMdEpCd3ZabHpfOTh5VmlTWlJoZEo1WU1DRWJzb2RmZG55dWVidVRLRnRINjgtaXdjWXJYS3VBNGNzN19nWi1LLUsyMlpLR2VuUHBtbHlfcDlvZi1DZU1rUXRNWG8yQWIxcjNTdmFBYkFnU2dyM0p4eVQ2MQ?oc=5",
+      "body_status": "full",
+      "body_chars": 1540,
+      "body_sha256": "102431a344a04ec57c15102ab6c8479415a77e88e595b31a9b9da1f41c6e7a95",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-24",
+      "quotes": [
+        "Earlier this spring, Kazakh media reported that a 70% stake in a tungsten deposit had been sold to a company with US participation.",
+        "\"Under this agreement, Cove Capital receives a 70% equity stake in the joint venture, but this has no bearing on the assessed value of the deposit."
+      ],
+      "resolve_method": "decoder"
+    },
+    {
+      "id": "afd354543852",
+      "title": "Hundreds in Laos stage rare protest against Chinese-backed mining project - Radio Free Asia",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS01mSmZHNG5DRjVIdjNYc1ZyN3k0WnA5RmVJMkE0OEtNbXJYS2daQ1FGaGhER1JKcU4zb2pzMk90UDNEWEZjM3M3TGp0NnBZY0tvT0Y3UXZHblZ4RnpHWXRwQWgzZUhNcXJFN2tnaG4zeVA5VkZWQjZfREN4UjNQMHgxMFg0U00?oc=5",
+      "source": "Google News (LA:en)",
+      "source_language": "en",
+      "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQS01mSmZHNG5DRjVIdjNYc1ZyN3k0WnA5RmVJMkE0OEtNbXJYS2daQ1FGaGhER1JKcU4zb2pzMk90UDNEWEZjM3M3TGp0NnBZY0tvT0Y3UXZHblZ4RnpHWXRwQWgzZUhNcXJFN2tnaG4zeVA5VkZWQjZfREN4UjNQMHgxMFg0U00?oc=5\" target=\"_blank\">Hundreds in Laos stage rare protest against Chinese-backed mining project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Radio Free Asia</font>",
+      "published": "2026-12-23",
+      "tier_weight": 1,
+      "priority_boost": 0,
+      "source_type": "google_news",
+      "search_query": "Laos Ministry of Industry and Commerce mining",
+      "country": "Laos",
+      "score": 3,
+      "card_id": "619b8e8de52c",
+      "resolved_url": "https://rfa.org/english/laos/2026/12/23/laos-mining-villagers-protest-china",
+      "gnews_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS01mSmZHNG5DRjVIdjNYc1ZyN3k0WnA5RmVJMkE0OEtNbXJYS2daQ1FGaGhER1JKcU4zb2pzMk90UDNEWEZjM3M3TGp0NnBZY0tvT0Y3UXZHblZ4RnpHWXRwQWgzZUhNcXJFN2tnaG4zeVA5VkZWQjZfREN4UjNQMHgxMFg0U00?oc=5",
+      "body_status": "full",
+      "body_chars": 5013,
+      "body_sha256": "dc29819856e23fce2f5b5b24b2c720922d3925dbf2a4a69259c1349b90232019",
+      "body_source": "trafilatura",
+      "block_type": null,
+      "extracted_date": "2026-12-23",
+      "quotes": [
+        "“They say the land belongs to the government, but the government must ensure that people have somewhere to live and a means to make a living,” she said.",
+        "21 as a Chinese-owned company attempted to bring excavators into the area to begin mining operations near the Nam Nga waterway."
+      ],
+      "resolve_method": "decoder"
+    }
+  ],
+  "madini_collection_at": "2026-12-27T02:22:12.872542+00:00"
+}
